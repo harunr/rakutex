@@ -8,13 +8,19 @@
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Company setting from the ACF options page, with a fallback when ACF is inactive or the field is empty.
+ * Company setting from Raku Tex → Company settings (native WP options, with ACF fallback).
  *
- * @param string $key      ACF field name.
+ * @param string $key      Setting key.
  * @param mixed  $fallback Value used when nothing is stored.
  * @return mixed
  */
 function rakutex_opt( string $key, $fallback = '' ) {
+	if ( function_exists( 'rakutex_get_settings' ) ) {
+		$settings = rakutex_get_settings();
+		if ( array_key_exists( $key, $settings ) && '' !== $settings[ $key ] && null !== $settings[ $key ] ) {
+			return $settings[ $key ];
+		}
+	}
 	if ( function_exists( 'get_field' ) ) {
 		$value = get_field( $key, 'option' );
 		if ( '' !== $value && null !== $value && false !== $value ) {
@@ -22,6 +28,41 @@ function rakutex_opt( string $key, $fallback = '' ) {
 		}
 	}
 	return $fallback;
+}
+
+/**
+ * Post meta helper with ACF fallback.
+ *
+ * @param int    $post_id  Post ID.
+ * @param string $key      Meta key.
+ * @param mixed  $fallback Default value.
+ * @return mixed
+ */
+function rakutex_meta( int $post_id, string $key, $fallback = '' ) {
+	$val = get_post_meta( $post_id, $key, true );
+	if ( '' !== $val && null !== $val && false !== $val ) {
+		return $val;
+	}
+	if ( function_exists( 'get_field' ) ) {
+		$acf_val = get_field( $key, $post_id );
+		if ( '' !== $acf_val && null !== $acf_val && false !== $acf_val ) {
+			return $acf_val;
+		}
+	}
+	return $fallback;
+}
+
+/**
+ * List of the 28 built-in Raku Tex SVG icons.
+ *
+ * @return string[]
+ */
+function rakutex_available_icons(): array {
+	return array(
+		'knit', 'heavyknit', 'woven', 'denim', 'sweater', 'outerwear', 'active', 'lingerie', 'accessories', 'home',
+		'sourcing', 'development', 'fabric', 'merchandising', 'quality', 'monitoring', 'logistics', 'compliance',
+		'leaf', 'globe', 'factory', 'kaizen', 'price', 'service', 'users', 'education', 'target', 'flag',
+	);
 }
 
 /**

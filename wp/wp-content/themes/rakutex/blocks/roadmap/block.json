@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/roadmap",
+  "title": "Sustainability & Company Roadmap",
+  "description": "Milestone timeline cards with year, icon, status badge, title and description.",
+  "category": "rakutex",
+  "icon": "flag",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "Roadmap" },
+    "heading": { "type": "string", "default": "Measurable steps toward" },
+    "accent": { "type": "string", "default": "responsible sourcing." },
+    "lead": { "type": "string", "default": "" },
+    "items": {
+      "type": "array",
+      "default": [
+        { "year": "2024", "title": "100% Accord / RSC-vetted partner base", "text": "Every partner factory audited for structural, electrical, fire and social compliance before onboarding.", "icon": "compliance", "status": "Active" },
+        { "year": "2025", "title": "Preferred fiber & chemical traceability", "text": "Prioritizing GOTS, OCS, GRS and OEKO-TEX Standard 100 mills across core knit and woven programs.", "icon": "leaf", "status": "In progress" },
+        { "year": "2026+", "title": "Digital tech-pack & QA reporting", "text": "Standardized digital AQL inspection logs and buyer-ready compliance packs on every shipment.", "icon": "monitoring", "status": "Active" }
+      ]
+    }
+  },
+  "render": "file:./render.php"
+}

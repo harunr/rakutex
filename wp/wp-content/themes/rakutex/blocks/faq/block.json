@@ -1,13 +1,30 @@
 {
-	"$schema": "https://schemas.wp.org/trunk/block.json",
-	"apiVersion": 3,
-	"name": "rakutex/faq",
-	"title": "FAQ",
-	"category": "rakutex",
-	"icon": "editor-help",
-	"description": "Accordion of buyer questions. Outputs FAQPage structured data. Works without JavaScript.",
-	"keywords": [ "faq", "questions", "accordion", "schema" ],
-	"attributes": { "align": { "type": "string", "default": "full" } },
-	"supports": { "align": [ "full" ], "anchor": true, "html": false },
-	"acf": { "mode": "preview", "renderTemplate": "render.php" }
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/faq",
+  "title": "FAQ Accordion",
+  "description": "Buyer questions accordion with automatic FAQPage JSON-LD schema.",
+  "category": "rakutex",
+  "icon": "editor-help",
+  "keywords": ["faq", "questions", "accordion"],
+  "editorScript": "rakutex-blocks-editor",
+  "supports": {
+    "align": ["full"],
+    "anchor": true,
+    "html": false
+  },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "Buyer questions" },
+    "heading": { "type": "string", "default": "Frequently asked" },
+    "lead": { "type": "string", "default": "Can’t find your answer? Message us on WhatsApp — the CEO and COO answer personally." },
+    "items": {
+      "type": "array",
+      "default": [
+        { "question": "What are your typical MOQs?", "answer": "MOQs depend on fabric and construction. Knitwear typically starts around 500–1,000 pieces per style/colour, with flexible trial runs for new partner brands." },
+        { "question": "What is the standard production lead time?", "answer": "Sample development takes 7–14 days. Bulk production runs 45–75 days from fabric and trim approval depending on wash and embellishment." }
+      ]
+    }
+  },
+  "render": "file:./render.php"
 }

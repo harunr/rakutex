@@ -1,13 +1,24 @@
 {
-	"$schema": "https://schemas.wp.org/trunk/block.json",
-	"apiVersion": 3,
-	"name": "rakutex/page-hero",
-	"title": "Page hero",
-	"category": "rakutex",
-	"icon": "cover-image",
-	"description": "Olive hero for inner pages: breadcrumb, eyebrow, heading with italic accent, lead.",
-	"keywords": [ "hero", "header", "title" ],
-	"attributes": { "align": { "type": "string", "default": "full" } },
-	"supports": { "align": [ "full" ], "anchor": true, "html": false },
-	"acf": { "mode": "preview", "renderTemplate": "render.php" }
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/page-hero",
+  "title": "Page Hero",
+  "description": "Olive header band with breadcrumb, eyebrow, H1 with italic accent and lead copy.",
+  "category": "rakutex",
+  "icon": "align-wide",
+  "keywords": ["hero", "header", "breadcrumb"],
+  "editorScript": "rakutex-blocks-editor",
+  "supports": {
+    "align": ["full"],
+    "anchor": true,
+    "html": false
+  },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "" },
+    "heading": { "type": "string", "default": "" },
+    "accent": { "type": "string", "default": "" },
+    "lead": { "type": "string", "default": "" }
+  },
+  "render": "file:./render.php"
 }

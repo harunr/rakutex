@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/hero",
+  "title": "Home Hero",
+  "description": "Full-bleed olive hero with display headline, dual CTAs, 4:5 arch image, and floating badge.",
+  "category": "rakutex",
+  "icon": "cover-image",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "Bangladesh Apparel Sourcing & Buying House · Est. 2024" },
+    "heading": { "type": "string", "default": "A sourcing platform of" },
+    "accent": { "type": "string", "default": "quality and comfort." },
+    "lead": { "type": "string", "default": "Direct factory sourcing, technical development, inline AQL quality inspection, and compliant export logistics from Dhaka to global apparel brands." },
+    "primaryLabel": { "type": "string", "default": "Request a quote →" },
+    "primaryUrl": { "type": "string", "default": "/contact/" },
+    "secondaryLabel": { "type": "string", "default": "Explore products" },
+    "secondaryUrl": { "type": "string", "default": "/products/" },
+    "imageId": { "type": "integer", "default": 0 },
+    "badgeTitle": { "type": "string", "default": "PQS Standard" },
+    "badgeText": { "type": "string", "default": "Price · Quality · Service" }
+  },
+  "render": "file:./render.php"
+}

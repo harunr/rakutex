@@ -1,27 +1,27 @@
 <?php
 /**
- * Block: rakutex/faq — Services page "Buyer questions". Native <details>, FAQPage JSON-LD.
+ * Block: rakutex/faq — Native <details> accordion + FAQPage JSON-LD.
  *
  * @package rakutex
- * @var array $block      ACF block settings.
- * @var bool  $is_preview True in the editor.
+ * @var array $attributes Block attributes.
  */
 
 defined( 'ABSPATH' ) || exit;
 
-$rakutex_heading = (string) ( get_field( 'heading' ) ? get_field( 'heading' ) : __( 'Frequently asked', 'rakutex' ) );
+$rakutex_eyebrow = (string) rakutex_attr( $attributes, 'eyebrow', __( 'Buyer questions', 'rakutex' ) );
+$rakutex_heading = (string) rakutex_attr( $attributes, 'heading', __( 'Frequently asked', 'rakutex' ) );
+$rakutex_lead    = (string) rakutex_attr( $attributes, 'lead', __( 'Can’t find your answer? Message us on WhatsApp — the CEO and COO answer personally.', 'rakutex' ) );
 $rakutex_items   = array_filter(
-	(array) get_field( 'items' ),
+	(array) rakutex_attr( $attributes, 'items', array() ),
 	static function ( $row ) {
 		return is_array( $row ) && ! empty( $row['question'] ) && ! empty( $row['answer'] );
 	}
 );
+
 if ( ! $rakutex_items ) {
-	if ( ! empty( $is_preview ) ) {
-		echo '<p class="rt-alert rt-alert--error">' . esc_html__( 'Add at least one question and answer.', 'rakutex' ) . '</p>';
-	}
 	return;
 }
+
 $rakutex_schema = array(
 	'@context'   => 'https://schema.org',
 	'@type'      => 'FAQPage',
@@ -31,9 +31,9 @@ $rakutex_schema = array(
 <section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--paper' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 	<div class="rt-container rt-split">
 		<div class="rt-stack" style="--rt-stack-gap:16px">
-			<p class="rt-eyebrow"><?php esc_html_e( 'Buyer questions', 'rakutex' ); ?></p>
+			<?php if ( $rakutex_eyebrow ) : ?><p class="rt-eyebrow"><?php echo esc_html( $rakutex_eyebrow ); ?></p><?php endif; ?>
 			<h2 class="rt-h2"><?php echo esc_html( $rakutex_heading ); ?></h2>
-			<p class="rt-lead"><?php esc_html_e( 'Can’t find your answer? Message us on WhatsApp — the CEO and COO answer personally.', 'rakutex' ); ?></p>
+			<?php if ( $rakutex_lead ) : ?><p class="rt-lead"><?php echo esc_html( $rakutex_lead ); ?></p><?php endif; ?>
 		</div>
 		<div class="rt-faq">
 			<?php
@@ -54,7 +54,7 @@ $rakutex_schema = array(
 			<?php endforeach; ?>
 		</div>
 	</div>
-	<?php if ( empty( $is_preview ) ) : ?>
+	<?php if ( ! ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) : ?>
 		<script type="application/ld+json"><?php echo wp_json_encode( $rakutex_schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ); ?></script>
 	<?php endif; ?>
 </section>

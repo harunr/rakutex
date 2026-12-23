@@ -14,7 +14,7 @@ defined( 'ABSPATH' ) || exit;
 		<div class="rt-footer__cols">
 			<div class="rt-stack" style="--rt-stack-gap:18px">
 				<img src="<?php echo esc_url( rakutex_logo( 'gold' ) ); ?>" alt="Raku Tex BD." width="230" height="49">
-				<p style="margin:0;font-size:14px;line-height:1.65"><?php esc_html_e( 'A Bangladesh sourcing and buying house serving brands, retailers and importers across Asia, Europe and the USA.', 'rakutex' ); ?></p>
+				<p style="margin:0;font-size:14px;line-height:1.65"><?php echo esc_html( (string) rakutex_opt( 'footer_tagline', 'A Bangladesh sourcing and buying house serving brands, retailers and importers across Asia, Europe and the USA.' ) ); ?></p>
 				<p class="rt-eyebrow" style="color:var(--rt-color-gold-500)">PQS — Price · Quality · Service</p>
 			</div>
 			<nav aria-label="<?php esc_attr_e( 'Footer — explore', 'rakutex' ); ?>">
@@ -38,9 +38,9 @@ defined( 'ABSPATH' ) || exit;
 					)
 				);
 				foreach ( $rakutex_leaders as $rakutex_leader ) :
-					$rakutex_role  = function_exists( 'get_field' ) ? (string) get_field( 'role', $rakutex_leader->ID ) : '';
-					$rakutex_phone = function_exists( 'get_field' ) ? (string) get_field( 'phone', $rakutex_leader->ID ) : '';
-					$rakutex_mail  = function_exists( 'get_field' ) ? (string) get_field( 'email', $rakutex_leader->ID ) : '';
+					$rakutex_role  = (string) rakutex_meta( $rakutex_leader->ID, 'role', '' );
+					$rakutex_phone = (string) rakutex_meta( $rakutex_leader->ID, 'phone', '' );
+					$rakutex_mail  = (string) rakutex_meta( $rakutex_leader->ID, 'email', '' );
 					?>
 					<div>
 						<strong style="color:#fff"><?php echo esc_html( get_the_title( $rakutex_leader ) . ( $rakutex_role ? ', ' . $rakutex_role : '' ) ); ?></strong><br>
@@ -52,7 +52,7 @@ defined( 'ABSPATH' ) || exit;
 		</div>
 		<div class="rt-footer__bottom">
 			<span>© <?php echo esc_html( wp_date( 'Y' ) ); ?> Raku Tex BD. <?php esc_html_e( 'All rights reserved. Est. June 2024.', 'rakutex' ); ?></span>
-			<span><?php esc_html_e( 'Partner factory details are shared with buyers on request, under NDA.', 'rakutex' ); ?></span>
+			<span><?php echo esc_html( (string) rakutex_opt( 'footer_note', 'Partner factory details are shared with buyers on request, under NDA.' ) ); ?></span>
 			<?php the_privacy_policy_link(); ?>
 		</div>
 	</div>

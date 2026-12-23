@@ -41,12 +41,4 @@ add_action(
 	}
 );
 
-/** Tell admins the theme needs ACF Pro for its blocks and settings. */
-add_action(
-	'admin_notices',
-	function () {
-		if ( ! function_exists( 'acf_register_block_type' ) && current_user_can( 'activate_plugins' ) ) {
-			echo '<div class="notice notice-warning"><p>' . esc_html__( 'Raku Tex BD theme: activate Advanced Custom Fields PRO to enable the Raku Tex blocks and Company settings.', 'rakutex' ) . '</p></div>';
-		}
-	}
-);
+/* ACF Free is used for optional field groups; native Settings & Gutenberg blocks handle options and layout. */

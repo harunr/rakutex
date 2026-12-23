@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/rfq-form",
+  "title": "Request for Quote (RFQ) Form",
+  "description": "3-section buyer inquiry & tech-pack upload form paired with Company Settings contact details.",
+  "category": "rakutex",
+  "icon": "email-alt",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "Request a quote" },
+    "heading": { "type": "string", "default": "Send your tech pack or" },
+    "accent": { "type": "string", "default": "sourcing brief." },
+    "lead": { "type": "string", "default": "Share your style specifications, target FOB and delivery window. We respond within 24 business hours." },
+    "gravityFormId": { "type": "string", "default": "" }
+  },
+  "render": "file:./render.php"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/process",
+  "title": "Work Model / Process",
+  "description": "Step-by-step apparel sourcing workflow in grid, tabs, or vertical layout.",
+  "category": "rakutex",
+  "icon": "list-view",
+  "editorScript": "rakutex-blocks-editor",
+  "viewScript": "file:./view.js",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "How we work" },
+    "heading": { "type": "string", "default": "From tech pack to" },
+    "accent": { "type": "string", "default": "port departure." },
+    "lead": { "type": "string", "default": "" },
+    "style": { "type": "string", "default": "grid" },
+    "items": {
+      "type": "array",
+      "default": [
+        { "phase": "01", "title": "Tech Pack & Costing", "text": "Review BOM, target FOB, fabric availability and match to vetted partner factories.", "steps": "BOM & spec audit\nTransparent FOB quote" },
+        { "phase": "02", "title": "Sampling & Approvals", "text": "Proto, fit, lab dips, strike-offs and pre-production (PP) sample sign-off.", "steps": "7–14 day proto sample\nPP sample lock" },
+        { "phase": "03", "title": "Bulk Production & QC", "text": "Daily inline floor monitoring, fabric shrinkage checks and AQL 2.5 final audit.", "steps": "Inline QA checks\nAQL 2.5 final report" },
+        { "phase": "04", "title": "Export & Delivery", "text": "Full shipping docs, inspection certificates and container loading supervision.", "steps": "GSP / CO / packing list\nOn-time vessel departure" }
+      ]
+    }
+  },
+  "render": "file:./render.php"
+}

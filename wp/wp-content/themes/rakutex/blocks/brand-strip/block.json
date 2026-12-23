@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/brand-strip",
+  "title": "Approved Brand Strip",
+  "description": "Displays brands marked Approved in Raku Tex → Company Settings.",
+  "category": "rakutex",
+  "icon": "awards",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "Trusted experience" },
+    "heading": { "type": "string", "default": "Leadership experience across global apparel programs" },
+    "note": { "type": "string", "default": "" }
+  },
+  "render": "file:./render.php"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/leaders",
+  "title": "Leadership Team",
+  "description": "Queries rt_leader posts in teaser (Home) or full profile (About) layout.",
+  "category": "rakutex",
+  "icon": "businessperson",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "Leadership" },
+    "heading": { "type": "string", "default": "Direct accountability from" },
+    "accent": { "type": "string", "default": "our founders." },
+    "lead": { "type": "string", "default": "" },
+    "layout": { "type": "string", "default": "teaser" }
+  },
+  "render": "file:./render.php"
+}

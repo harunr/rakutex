@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/spec-table",
+  "title": "Specification Table",
+  "description": "Two-column capability and specification definition list.",
+  "category": "rakutex",
+  "icon": "editor-table",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "Capabilities" },
+    "heading": { "type": "string", "default": "Technical" },
+    "accent": { "type": "string", "default": "specifications." },
+    "lead": { "type": "string", "default": "" },
+    "rows": {
+      "type": "array",
+      "default": [
+        { "label": "Fabrics", "value": "100% Cotton, CVC, TC, Organic, Modal, Bamboo, Recycled Poly" },
+        { "label": "GSM range", "value": "140 GSM – 420 GSM" },
+        { "label": "MOQ", "value": "500–1,000 pcs per style / colourway" }
+      ]
+    }
+  },
+  "render": "file:./render.php"
+}

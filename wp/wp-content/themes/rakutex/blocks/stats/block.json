@@ -1,13 +1,21 @@
 {
-	"$schema": "https://schemas.wp.org/trunk/block.json",
-	"apiVersion": 3,
-	"name": "rakutex/stats",
-	"title": "Stats strip",
-	"category": "rakutex",
-	"icon": "chart-bar",
-	"description": "Verified company figures from Raku Tex → Company settings → Proof.",
-	"keywords": [ "numbers", "proof", "stats" ],
-	"attributes": { "align": { "type": "string", "default": "full" } },
-	"supports": { "align": [ "full" ], "anchor": true, "html": false, "multiple": false },
-	"acf": { "mode": "preview", "renderTemplate": "render.php" }
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/stats",
+  "title": "Proof Stats Strip",
+  "description": "Displays verified headline statistics from Raku Tex → Company Settings.",
+  "category": "rakutex",
+  "icon": "chart-bar",
+  "keywords": ["stats", "numbers", "proof"],
+  "editorScript": "rakutex-blocks-editor",
+  "supports": {
+    "align": ["full"],
+    "anchor": true,
+    "html": false
+  },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "ariaLabel": { "type": "string", "default": "Raku Tex in numbers" }
+  },
+  "render": "file:./render.php"
 }

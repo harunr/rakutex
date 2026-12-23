@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/category-grid",
+  "title": "Product Category Grid",
+  "description": "Queries rt_category posts with optional family filter chips and live search.",
+  "category": "rakutex",
+  "icon": "grid-view",
+  "editorScript": "rakutex-blocks-editor",
+  "viewScript": "file:./view.js",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "What we source" },
+    "heading": { "type": "string", "default": "Ten apparel" },
+    "accent": { "type": "string", "default": "categories." },
+    "lead": { "type": "string", "default": "From everyday circular knits to technical outerwear and denim — sourced through audited specialist factories." },
+    "showFilters": { "type": "boolean", "default": true },
+    "showSearch": { "type": "boolean", "default": false },
+    "compact": { "type": "boolean", "default": false },
+    "linkLabel": { "type": "string", "default": "View all categories" },
+    "linkUrl": { "type": "string", "default": "/products/" }
+  },
+  "render": "file:./render.php"
+}

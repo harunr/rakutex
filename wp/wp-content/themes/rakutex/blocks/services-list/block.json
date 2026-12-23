@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/services-list",
+  "title": "Services List",
+  "description": "End-to-end apparel sourcing services in light cards or olive band layout.",
+  "category": "rakutex",
+  "icon": "portfolio",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "End-to-end execution" },
+    "heading": { "type": "string", "default": "Sourcing services built for" },
+    "accent": { "type": "string", "default": "global buyers." },
+    "lead": { "type": "string", "default": "" },
+    "style": { "type": "string", "default": "cards" },
+    "items": {
+      "type": "array",
+      "default": [
+        { "icon": "sourcing", "title": "Factory Sourcing & Costing", "text": "Matching each style to audited partner mills and garment factories with transparent FOB breakdowns.", "points": "Factory vetting & capacity allocation\nTarget FOB & MOQ negotiation" },
+        { "icon": "development", "title": "Sample & Fabric Development", "text": "Proto, fit, PP and TOP sample management alongside lab dips, strike-offs and wash trials.", "points": "7–14 day proto turnarounds\nFabric & trim R&D" },
+        { "icon": "quality", "title": "Inline & Final QA (AQL 2.5)", "text": "Independent on-site QA inspectors monitoring cutting, sewing, finishing and AQL 2.5 final audit.", "points": "Daily inline checkpoints\nPhoto-documented inspection reports" },
+        { "icon": "logistics", "title": "Compliance & Export Logistics", "text": "Full export documentation, customs coordination and on-time FOB / CIF shipment tracking.", "points": "L/C & TT documentation\nFreight & consolidation coordination" }
+      ]
+    }
+  },
+  "render": "file:./render.php"
+}

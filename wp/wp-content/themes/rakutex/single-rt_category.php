@@ -11,13 +11,12 @@ get_header();
 
 while ( have_posts() ) :
 	the_post();
-	$rakutex_has_acf = function_exists( 'get_field' );
-	$rakutex_icon    = $rakutex_has_acf ? (string) get_field( 'icon' ) : 'knit';
-	$rakutex_types   = $rakutex_has_acf ? (array) get_field( 'product_types' ) : array();
-	$rakutex_specs   = $rakutex_has_acf ? (array) get_field( 'spec_rows' ) : array();
-	$rakutex_gallery = $rakutex_has_acf ? (array) get_field( 'gallery' ) : array();
-	$rakutex_checks  = $rakutex_has_acf ? (array) get_field( 'checkpoints' ) : array();
-	$rakutex_related = $rakutex_has_acf ? (array) get_field( 'related' ) : array();
+	$rakutex_icon    = (string) rakutex_meta( get_the_ID(), 'icon', 'knit' );
+	$rakutex_types   = (array) rakutex_meta( get_the_ID(), 'product_types', array() );
+	$rakutex_specs   = (array) rakutex_meta( get_the_ID(), 'spec_rows', array() );
+	$rakutex_gallery = (array) rakutex_meta( get_the_ID(), 'gallery', array() );
+	$rakutex_checks  = (array) rakutex_meta( get_the_ID(), 'checkpoints', array() );
+	$rakutex_related = (array) rakutex_meta( get_the_ID(), 'related', array() );
 	$rakutex_family  = get_the_terms( get_the_ID(), 'rt_family' );
 	?>
 	<section class="rt-section rt-section--paper">
@@ -50,11 +49,13 @@ while ( have_posts() ) :
 			</div>
 			<div class="rt-stack" style="--rt-stack-gap:12px">
 				<?php if ( $rakutex_gallery ) : ?>
-					<div class="rt-media-slot" style="aspect-ratio:5/4"><?php echo wp_get_attachment_image( $rakutex_gallery[0]['ID'], 'large' ); ?></div>
+					<?php $rakutex_first_id = is_array( $rakutex_gallery[0] ) ? (int) ( $rakutex_gallery[0]['ID'] ?? 0 ) : (int) $rakutex_gallery[0]; ?>
+					<div class="rt-media-slot" style="aspect-ratio:5/4"><?php echo wp_get_attachment_image( $rakutex_first_id, 'large' ); ?></div>
 					<?php if ( count( $rakutex_gallery ) > 1 ) : ?>
 						<div class="rt-grid" style="--rt-grid-min:80px;gap:12px">
 							<?php foreach ( array_slice( $rakutex_gallery, 1 ) as $rakutex_img ) : ?>
-								<div class="rt-media-slot" style="aspect-ratio:1"><?php echo wp_get_attachment_image( $rakutex_img['ID'], 'thumbnail' ); ?></div>
+								<?php $rakutex_img_id = is_array( $rakutex_img ) ? (int) ( $rakutex_img['ID'] ?? 0 ) : (int) $rakutex_img; ?>
+								<div class="rt-media-slot" style="aspect-ratio:1"><?php echo wp_get_attachment_image( $rakutex_img_id, 'thumbnail' ); ?></div>
 							<?php endforeach; ?>
 						</div>
 					<?php endif; ?>
@@ -138,8 +139,8 @@ while ( have_posts() ) :
 				<div class="rt-grid" style="--rt-grid-min:260px;gap:16px">
 					<?php foreach ( $rakutex_related as $rakutex_rel ) : ?>
 						<a class="rt-card rt-card--paper rt-card--link" href="<?php echo esc_url( get_permalink( $rakutex_rel ) ); ?>" style="flex-direction:row;align-items:center;gap:16px;padding:22px">
-							<span style="color:var(--rt-link)"><?php echo rakutex_icon( (string) get_field( 'icon', $rakutex_rel ), 48 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
-							<span class="rt-stack" style="--rt-stack-gap:2px"><span class="rt-card__title"><?php echo esc_html( get_the_title( $rakutex_rel ) ); ?></span><span class="rt-card__text" style="font-size:14px"><?php echo esc_html( (string) get_field( 'summary', $rakutex_rel ) ); ?></span></span>
+							<span style="color:var(--rt-link)"><?php echo rakutex_icon( (string) rakutex_meta( (int) $rakutex_rel, 'icon', 'knit' ), 48 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+							<span class="rt-stack" style="--rt-stack-gap:2px"><span class="rt-card__title"><?php echo esc_html( get_the_title( $rakutex_rel ) ); ?></span><span class="rt-card__text" style="font-size:14px"><?php echo esc_html( (string) rakutex_meta( (int) $rakutex_rel, 'summary', '' ) ); ?></span></span>
 						</a>
 					<?php endforeach; ?>
 				</div>
