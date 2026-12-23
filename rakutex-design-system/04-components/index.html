@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raku Tex BD. — component library</title>
+<link rel="stylesheet" href="../05-wordpress-theme/rakutex/assets/css/fonts.css">
+<link rel="stylesheet" href="../05-wordpress-theme/rakutex/assets/css/tokens.css">
+<link rel="stylesheet" href="../05-wordpress-theme/rakutex/assets/css/components.css">
+<style>
+  /* Showcase-only chrome */
+  .sc-label { font: 12px/1.4 'JetBrains Mono', ui-monospace, monospace; color: var(--rt-text-subtle); margin: 0; }
+  .sc-block { display: flex; flex-direction: column; gap: 18px; }
+  .sc-swatch { border-radius: 12px; padding: 14px; min-height: 92px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 12px; line-height: 1.4; }
+</style>
+</head>
+<body>
+<a class="rt-skip" href="#main">Skip to content</a>
+
+<!-- ============ HEADER (header.php) ============ -->
+<header class="rt-header">
+  <div class="rt-header__util"><div class="rt-container">
+    <span>Sourcing &amp; buying house · Uttara, Dhaka, Bangladesh</span>
+    <div class="rt-row" style="gap:24px"><a href="mailto:zakaria@rakutex.com">zakaria@rakutex.com</a><a class="is-accent" href="https://wa.me/8801676792044">WhatsApp +880 1676 792044</a></div>
+  </div></div>
+  <div class="rt-header__bar"><div class="rt-container">
+    <a class="rt-header__logo" href="#" aria-label="Raku Tex BD. — home"><img src="../05-wordpress-theme/rakutex/assets/images/logo/rakutex-logo-gold.svg" alt="Raku Tex BD." width="215" height="46"></a>
+    <nav class="rt-nav" aria-label="Main">
+      <ul class="menu"><li class="current-menu-item"><a href="#">Home</a></li><li><a href="#">About</a></li><li><a href="#">Services</a></li><li><a href="#">Products</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Contact</a></li></ul>
+      <a class="rt-btn rt-btn--gold" href="#">Request a quote <span aria-hidden="true">→</span></a>
+    </nav>
+    <button class="rt-menu-toggle" type="button" aria-expanded="false" aria-controls="rt-mobile-nav" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+      <svg class="rt-icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7H20M4 12H20M4 17H20"/></svg>
+      <svg class="rt-icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg>
+    </button>
+  </div></div>
+  <div class="rt-mobile-nav" id="rt-mobile-nav">
+    <ul class="menu"><li><a href="#">Home</a></li><li><a href="#">About</a></li><li><a href="#">Services</a></li><li><a href="#">Products</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Contact</a></li></ul>
+    <a class="rt-btn rt-btn--gold" href="#">Request a quote</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ PAGE HERO (rakutex/page-hero) ============ -->
+<section class="rt-section rt-section--brand">
+  <img class="rt-watermark" src="../05-wordpress-theme/rakutex/assets/images/logo/rakutex-mark-white.svg" alt="" aria-hidden="true" style="right:-120px;bottom:-200px">
+  <div class="rt-container rt-stack" style="position:relative">
+    <nav class="rt-breadcrumb" aria-label="Breadcrumb"><a href="#">Home</a><span aria-hidden="true">/</span><span aria-current="page">Component library</span></nav>
+    <p class="rt-eyebrow">Design system · v1.0</p>
+    <h1 class="rt-h1" style="max-width:940px">Every building block of the site — <span class="rt-accent">live and in code.</span></h1>
+    <p class="rt-lead">Class names here are the same ones the WordPress theme uses. Resize the window to see the responsive behaviour; the header collapses below 960px.</p>
+    <div class="rt-row"><a class="rt-btn rt-btn--gold" href="#buttons">Request a quote →</a><a class="rt-btn rt-btn--ghost" href="#cards">Explore products</a></div>
+  </div>
+</section>
+
+<!-- ============ STATS (rakutex/stats) ============ -->
+<section class="rt-section--white" aria-label="Raku Tex in numbers">
+  <div class="rt-container rt-stats" style="padding-block:44px">
+    <div class="rt-stat"><span class="rt-stat__value">20+</span><span class="rt-stat__label">years of leadership experience in Bangladesh RMG</span></div>
+    <div class="rt-stat"><span class="rt-stat__value">100+</span><span class="rt-stat__label">partner factories across knit, woven, sweater &amp; accessories</span></div>
+    <div class="rt-stat"><span class="rt-stat__value">13</span><span class="rt-stat__label">markets served, from Japan and Korea to the UK and Mexico</span></div>
+    <div class="rt-stat"><span class="rt-stat__value">17</span><span class="rt-stat__label">compliance standards held across our factory network</span></div>
+  </div>
+</section>
+
+<!-- ============ TYPE & COLOUR ============ -->
+<section class="rt-section rt-section--paper">
+  <div class="rt-container rt-split">
+    <div class="sc-block">
+      <p class="sc-label">.rt-eyebrow · .rt-display · .rt-h1 · .rt-h2 · .rt-h3 · .rt-h4 · .rt-lead · body · .rt-small</p>
+      <p class="rt-eyebrow">What we source</p>
+      <p class="rt-display">Sourced <span class="rt-accent">right</span></p>
+      <h2 class="rt-h1">Page title</h2>
+      <h2 class="rt-h2">Section heading</h2>
+      <h3 class="rt-h3">Card heading</h3>
+      <h4 class="rt-h4">Sub-heading in Lato</h4>
+      <p class="rt-lead">Introductory paragraph under a heading, in Lato at the lead size.</p>
+      <p style="margin:0">Body copy for paragraphs and lists. <a href="#">A text link</a> sits in olive.</p>
+      <p class="rt-small" style="margin:0">Captions and helper text.</p>
+    </div>
+    <div class="sc-block">
+      <p class="sc-label">--rt-color-* (see 03-tokens)</p>
+      <div class="rt-grid" style="--rt-grid-min:120px;gap:10px">
+        <div class="sc-swatch" style="background:var(--rt-color-olive-500);color:#fff"><strong>olive-500</strong>#57622A</div>
+        <div class="sc-swatch" style="background:var(--rt-color-gold-500)"><strong>gold-500</strong>#F2B72E</div>
+        <div class="sc-swatch" style="background:var(--rt-color-olive-900);color:#fff"><strong>olive-900</strong>#262B11</div>
+        <div class="sc-swatch" style="background:var(--rt-color-olive-50);border:1px solid var(--rt-border)"><strong>olive-50</strong>#F4F5EC</div>
+        <div class="sc-swatch" style="background:var(--rt-color-paper);border:1px solid var(--rt-border)"><strong>paper</strong>#FAFAF4</div>
+        <div class="sc-swatch" style="background:var(--rt-color-ink);color:#fff"><strong>ink</strong>#1C1F12</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUTTONS & CHIPS ============ -->
+<section class="rt-section rt-section--white" id="buttons">
+  <div class="rt-container rt-split">
+    <div class="sc-block">
+      <p class="sc-label">.rt-btn--gold · --olive · --outline · --sm · [disabled] · .rt-link-arrow</p>
+      <div class="rt-row">
+        <a class="rt-btn rt-btn--gold" href="#">Request a quote →</a>
+        <a class="rt-btn rt-btn--olive" href="#">View all products</a>
+        <a class="rt-btn rt-btn--outline" href="#">Capabilities</a>
+      </div>
+      <div class="rt-row">
+        <a class="rt-btn rt-btn--gold rt-btn--sm" href="#">Small</a>
+        <button class="rt-btn rt-btn--gold" type="button" disabled>Disabled</button>
+        <a class="rt-link-arrow" href="#">See every step</a>
+      </div>
+      <p class="sc-label">.rt-chip[aria-pressed] — click to toggle</p>
+      <div class="rt-row" style="gap:8px" data-sc-chips>
+        <button class="rt-chip" type="button" aria-pressed="true">✓ Knitwear</button>
+        <button class="rt-chip" type="button" aria-pressed="false">+ Woven</button>
+        <button class="rt-chip" type="button" aria-pressed="false">+ Denim</button>
+        <button class="rt-chip" type="button" aria-pressed="false">+ Sweaters</button>
+      </div>
+      <div class="rt-row" style="gap:8px"><span class="rt-tag">Polo shirts</span><span class="rt-tag">T-shirts</span><span class="rt-badge">Materials</span></div>
+    </div>
+    <div class="sc-block rt-section--brand" style="border-radius:var(--rt-radius-xl);padding:32px">
+      <p class="sc-label" style="color:var(--rt-color-olive-100)">On olive: .rt-btn--gold · .rt-btn--ghost · .rt-cert</p>
+      <div class="rt-row"><a class="rt-btn rt-btn--gold" href="#">Request a quote →</a><a class="rt-btn rt-btn--ghost" href="#">Explore products</a></div>
+      <div class="rt-row" style="gap:10px"><span class="rt-cert">GOTS</span><span class="rt-cert">OEKO-TEX</span><span class="rt-cert">BSCI</span><span class="rt-cert">WRAP</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARDS ============ -->
+<section class="rt-section rt-section--paper" id="cards">
+  <div class="rt-container sc-block">
+    <p class="sc-label">.rt-card--link (category) · .rt-card (pillar) · .rt-card--deep · .rt-leader · .rt-process</p>
+    <div class="rt-grid" style="--rt-grid-min:220px">
+      <a class="rt-card rt-card--link" href="#"><img class="rt-card__icon" src="../05-wordpress-theme/rakutex/assets/icons/olive/knit.svg" alt="" aria-hidden="true"><span class="rt-card__title">Knitwear</span><span class="rt-card__text">T-shirts, polos, tops and bottoms</span><span class="rt-card__more">Inquire →</span></a>
+      <a class="rt-card rt-card--link" href="#"><img class="rt-card__icon" src="../05-wordpress-theme/rakutex/assets/icons/olive/woven.svg" alt="" aria-hidden="true"><span class="rt-card__title">Woven</span><span class="rt-card__text">Formal and casual shirts, trousers</span><span class="rt-card__more">Inquire →</span></a>
+      <div class="rt-card"><img class="rt-card__icon" src="../05-wordpress-theme/rakutex/assets/icons/olive/quality.svg" alt="" aria-hidden="true"><h3 class="rt-card__title">Quality</h3><p class="rt-card__text">Monitored from cotton to final finishing, with inspection at every stage.</p></div>
+      <div class="rt-card rt-card--deep"><img class="rt-card__icon" src="../05-wordpress-theme/rakutex/assets/icons/gold/leaf.svg" alt="" aria-hidden="true"><h3 class="rt-card__title">Responsible materials</h3><p class="rt-card__text">Proof of organic and/or recycled supply.</p></div>
+    </div>
+    <div class="rt-grid" style="--rt-grid-min:420px">
+      <div class="rt-leader"><img class="rt-leader__photo" src="../02-brand/photos/ceo-kazi-zakaria.jpg" alt="Kazi Zakaria, CEO"><div class="rt-stack" style="--rt-stack-gap:8px"><span class="rt-eyebrow" style="font-size:12px">CEO</span><span class="rt-leader__name">Kazi Zakaria</span><span class="rt-card__text">20 years in RMG marketing, sourcing and supply-chain management.</span></div></div>
+      <div class="rt-process" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+        <div class="rt-process__step"><span class="rt-process__num">01</span><h3 class="rt-card__title">Quotation</h3></div>
+        <div class="rt-process__step"><span class="rt-process__num">02</span><h3 class="rt-card__title">Risk analysis</h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FORM (Gravity Forms field styles) ============ -->
+<section class="rt-section rt-section--white">
+  <div class="rt-container rt-split">
+    <form class="rt-card" style="padding:clamp(24px,3.5vw,40px);gap:22px" onsubmit="return false" novalidate>
+      <p class="sc-label">.rt-field · .rt-input · .rt-select · .rt-textarea · .is-invalid · .rt-drop · .rt-check</p>
+      <div class="rt-alert rt-alert--error" role="alert"><strong>Please check 1 field</strong> highlighted below.</div>
+      <div class="rt-form-grid">
+        <div class="rt-field"><label class="rt-label" for="f1">Full name <span class="rt-required">*</span></label><input class="rt-input" id="f1" autocomplete="name"></div>
+        <div class="rt-field is-invalid"><label class="rt-label" for="f2">Work email <span class="rt-required">*</span></label><input class="rt-input" id="f2" type="email" value="buyer@" aria-invalid="true" aria-describedby="f2e"><span class="rt-error-text" id="f2e">Please enter a valid email address.</span></div>
+        <div class="rt-field"><label class="rt-label" for="f3">Quantity per style</label><select class="rt-select" id="f3"><option>1,000 – 5,000 pcs</option><option>5,000 – 20,000 pcs</option></select></div>
+        <div class="rt-field rt-field--full"><label class="rt-label" for="f4">Describe your request <span class="rt-required">*</span></label><textarea class="rt-textarea" id="f4" placeholder="Style, fabric, sizes, certifications…"></textarea><span class="rt-help">At least 20 characters.</span></div>
+      </div>
+      <label class="rt-drop" for="f5"><img src="../05-wordpress-theme/rakutex/assets/icons/olive/fabric.svg" width="36" height="36" alt="" aria-hidden="true"><strong>Drop your tech pack here, or browse</strong><span class="rt-help">PDF, AI, PSD, XLSX, JPG, PNG or ZIP · up to 5 × 25 MB</span><input id="f5" type="file" multiple></label>
+      <label class="rt-check"><input type="checkbox"> I agree that Raku Tex BD. may use these details to respond to my inquiry.</label>
+      <div class="rt-row"><button class="rt-btn rt-btn--gold" type="submit">Send inquiry →</button></div>
+    </form>
+    <!-- ============ FAQ (rakutex/faq) ============ -->
+    <div class="sc-block">
+      <p class="sc-label">.rt-faq — native &lt;details&gt;, works without JS</p>
+      <div class="rt-faq">
+        <details class="rt-faq__item" open><summary>Do you own a factory?</summary><div class="rt-faq__answer">No. Raku Tex BD. is a sourcing and buying house working with 100+ partner factories across knit, woven, sweater and accessories.</div></details>
+        <details class="rt-faq__item"><summary>What is your minimum order quantity (MOQ)?</summary><div class="rt-faq__answer">MOQs depend on the product, fabric and factory. Every buyer is welcome on an MOQ basis.</div></details>
+        <details class="rt-faq__item"><summary>Can you tell us which factories you work with?</summary><div class="rt-faq__answer">Factory details and valid certificates are shared with confirmed buyers on request, under NDA.</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND (rakutex/cta-band) ============ -->
+<section class="rt-section rt-section--gold">
+  <div class="rt-container rt-split rt-split--center">
+    <div class="rt-stack" style="--rt-stack-gap:14px"><h2 class="rt-h2">Have a tech pack? <span class="rt-accent">Send it today.</span></h2><p class="rt-lead">Share your design, quantities and target price. We’ll match it to the right factory and come back with costing and a sample plan.</p></div>
+    <div class="rt-row" style="justify-content:flex-end"><a class="rt-btn rt-btn--olive" href="#">Request a quote →</a><a class="rt-btn rt-btn--ink" href="#">WhatsApp us</a></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER (footer.php) ============ -->
+<footer class="rt-footer">
+  <img class="rt-watermark" src="../05-wordpress-theme/rakutex/assets/images/logo/rakutex-mark-white.svg" alt="" aria-hidden="true" style="right:-80px;bottom:-120px;opacity:.05;width:420px">
+  <div class="rt-container">
+    <div class="rt-footer__cols">
+      <div class="rt-stack" style="--rt-stack-gap:18px"><img src="../05-wordpress-theme/rakutex/assets/images/logo/rakutex-logo-gold.svg" alt="Raku Tex BD." width="230" height="49"><p style="margin:0;font-size:14px;line-height:1.65">A Bangladesh sourcing and buying house serving brands, retailers and importers across Asia, Europe and the USA.</p><p class="rt-eyebrow" style="color:var(--rt-color-gold-500)">PQS — Price · Quality · Service</p></div>
+      <nav aria-label="Footer — explore"><p class="rt-footer__title">Explore</p><ul><li><a href="#">About us</a></li><li><a href="#">Services &amp; work model</a></li><li><a href="#">Products</a></li><li><a href="#">Sustainability &amp; compliance</a></li><li><a href="#">Request a quote</a></li></ul></nav>
+      <nav aria-label="Footer — products"><p class="rt-footer__title">What we source</p><ul><li><a href="#">Knit &amp; heavy knit</a></li><li><a href="#">Woven &amp; denim</a></li><li><a href="#">Sweaters &amp; outerwear</a></li><li><a href="#">Activewear &amp; lingerie</a></li><li><a href="#">Accessories &amp; home textiles</a></li></ul></nav>
+      <div class="rt-stack" style="--rt-stack-gap:12px;font-size:14px;line-height:1.6"><p class="rt-footer__title">Office</p><div>Friends Rangdhanu, House 50 (1st Floor), Road 03, Sector 12, Uttara, Dhaka 1230, Bangladesh</div><div><strong style="color:#fff">Kazi Zakaria, CEO</strong><br><a href="tel:+8801676792044">+880 1676 792044</a> · <a style="color:var(--rt-color-gold-500)" href="mailto:zakaria@rakutex.com">zakaria@rakutex.com</a></div></div>
+    </div>
+    <div class="rt-footer__bottom"><span>© 2026 Raku Tex BD. All rights reserved. Est. June 2024.</span><span>Partner factory details are shared with buyers on request, under NDA.</span><a href="#">Privacy policy</a></div>
+  </div>
+</footer>
+<a class="rt-fab" href="https://wa.me/8801676792044" aria-label="Chat with Raku Tex on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.2c-.4 3.3 3.2 6.9 6.6 6.7l1-1.4-2-1.1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z"/></svg></a>
+
+<script src="../05-wordpress-theme/rakutex/assets/js/site.js"></script>
+<script>
+  document.querySelectorAll('[data-sc-chips] .rt-chip').forEach(function (c) {
+    c.addEventListener('click', function () {
+      var on = c.getAttribute('aria-pressed') !== 'true';
+      c.setAttribute('aria-pressed', String(on));
+      c.textContent = (on ? '✓ ' : '+ ') + c.textContent.replace(/^[✓+]\s/, '');
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+    "key": "group_rt_certification",
+    "title": "Certification",
+    "fields": [
+        {
+            "key": "field_rt_cert_group",
+            "label": "Group",
+            "name": "group",
+            "type": "select",
+            "choices": {
+                "materials": "Materials",
+                "social": "Social",
+                "environment": "Environment",
+                "safety": "Safety",
+                "quality": "Quality & security"
+            },
+            "return_format": "value"
+        },
+        {
+            "key": "field_rt_cert_desc",
+            "label": "Description",
+            "name": "description",
+            "type": "textarea",
+            "rows": 2
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "rt_certification"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "show_in_rest": 0,
+    "modified": 1767000000
+}

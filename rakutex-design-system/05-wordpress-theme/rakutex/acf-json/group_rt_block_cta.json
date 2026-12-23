@@ -1,0 +1,70 @@
+{
+    "key": "group_rt_block_cta",
+    "title": "Block — CTA band",
+    "fields": [
+        {
+            "key": "field_rt_cta_heading",
+            "label": "Heading",
+            "name": "heading",
+            "type": "text",
+            "default_value": "Have a tech pack?"
+        },
+        {
+            "key": "field_rt_cta_accent",
+            "label": "Accent (italic)",
+            "name": "accent",
+            "type": "text",
+            "default_value": "Send it today."
+        },
+        {
+            "key": "field_rt_cta_text",
+            "label": "Text",
+            "name": "text",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_rt_cta_primary",
+            "label": "Primary link",
+            "name": "primary",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_rt_cta_whatsapp",
+            "label": "Show WhatsApp button",
+            "name": "show_whatsapp",
+            "type": "true_false",
+            "ui": 1,
+            "default_value": 1
+        },
+        {
+            "key": "field_rt_cta_style",
+            "label": "Style",
+            "name": "style",
+            "type": "select",
+            "choices": {
+                "gold": "Gold",
+                "deep": "Deep olive"
+            },
+            "default_value": "gold"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "rakutex/cta-band"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "show_in_rest": 0,
+    "modified": 1767000000
+}

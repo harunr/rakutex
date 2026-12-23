@@ -1,0 +1,167 @@
+{
+    "key": "group_rt_options",
+    "title": "Company settings",
+    "fields": [
+        {
+            "key": "field_rt_opt_tab_contact",
+            "label": "Contact",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_rt_opt_address",
+            "label": "Office address",
+            "name": "address",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "Friends Rangdhanu, House 50 (1st Floor), Road 03, Sector 12, Uttara, Dhaka 1230, Bangladesh"
+        },
+        {
+            "key": "field_rt_opt_email",
+            "label": "Primary email",
+            "name": "email",
+            "type": "email",
+            "default_value": "zakaria@rakutex.com"
+        },
+        {
+            "key": "field_rt_opt_wa",
+            "label": "WhatsApp number (E.164)",
+            "name": "whatsapp",
+            "type": "text",
+            "default_value": "+8801676792044"
+        },
+        {
+            "key": "field_rt_opt_wa_msg",
+            "label": "WhatsApp default message",
+            "name": "whatsapp_message",
+            "type": "text",
+            "default_value": "Hello Raku Tex, I’d like to discuss an order."
+        },
+        {
+            "key": "field_rt_opt_map",
+            "label": "Google Maps embed URL",
+            "name": "map_embed",
+            "type": "url"
+        },
+        {
+            "key": "field_rt_opt_tab_proof",
+            "label": "Proof",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_rt_opt_stats",
+            "label": "Stats",
+            "name": "stats",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add stat",
+            "sub_fields": [
+                {
+                    "key": "field_rt_opt_stat_value",
+                    "label": "Value",
+                    "name": "value",
+                    "type": "text",
+                    "parent_repeater": "field_rt_opt_stats"
+                },
+                {
+                    "key": "field_rt_opt_stat_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text",
+                    "parent_repeater": "field_rt_opt_stats"
+                },
+                {
+                    "key": "field_rt_opt_stat_ok",
+                    "label": "Verified by client",
+                    "name": "verified",
+                    "type": "true_false",
+                    "ui": 1,
+                    "parent_repeater": "field_rt_opt_stats"
+                }
+            ],
+            "instructions": "Only rows marked verified are shown on the site."
+        },
+        {
+            "key": "field_rt_opt_brands",
+            "label": "Brand strip",
+            "name": "brands",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add brand",
+            "sub_fields": [
+                {
+                    "key": "field_rt_opt_brand_name",
+                    "label": "Brand",
+                    "name": "name",
+                    "type": "text",
+                    "parent_repeater": "field_rt_opt_brands"
+                },
+                {
+                    "key": "field_rt_opt_brand_ok",
+                    "label": "Approved to display",
+                    "name": "approved",
+                    "type": "true_false",
+                    "ui": 1,
+                    "parent_repeater": "field_rt_opt_brands"
+                }
+            ],
+            "instructions": "Only approved brands are shown. Written approval required."
+        },
+        {
+            "key": "field_rt_opt_tab_social",
+            "label": "Social & tracking",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_rt_opt_social",
+            "label": "Social links",
+            "name": "social",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add link",
+            "sub_fields": [
+                {
+                    "key": "field_rt_opt_social_net",
+                    "label": "Network",
+                    "name": "network",
+                    "type": "text",
+                    "parent_repeater": "field_rt_opt_social"
+                },
+                {
+                    "key": "field_rt_opt_social_url",
+                    "label": "URL",
+                    "name": "url",
+                    "type": "url",
+                    "parent_repeater": "field_rt_opt_social"
+                }
+            ]
+        },
+        {
+            "key": "field_rt_opt_ga4",
+            "label": "GA4 measurement ID",
+            "name": "ga4_id",
+            "type": "text",
+            "placeholder": "G-XXXXXXX",
+            "instructions": "Leave empty if Site Kit or GTM handles analytics."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "rakutex-company"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "show_in_rest": 0,
+    "modified": 1767000000
+}

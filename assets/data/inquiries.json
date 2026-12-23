@@ -1,0 +1,16 @@
+[
+    {
+        "timestamp": "2026-10-28T08:39:17+01:00",
+        "name": "Test Buyer",
+        "email": "buyer@fashionbrand.com",
+        "phone": "+44 7700 900077",
+        "company": "London Denim Co",
+        "country": "United Kingdom",
+        "category": "Denim Sourcing",
+        "quantity": "500 pcs",
+        "timeline": "Spring 2027",
+        "message": "Interested in 12oz comfort stretch denim samples.",
+        "mail_sent": false,
+        "ip": "127.0.0.1"
+    }
+]

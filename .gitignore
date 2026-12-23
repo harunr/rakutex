@@ -1,0 +1,5 @@
+ftp-credentials.json
+cpanel-credentials.json
+*.zip
+*.key
+*.pem

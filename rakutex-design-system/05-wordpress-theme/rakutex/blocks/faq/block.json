@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rakutex/faq",
+	"title": "FAQ",
+	"category": "rakutex",
+	"icon": "editor-help",
+	"description": "Accordion of buyer questions. Outputs FAQPage structured data. Works without JavaScript.",
+	"keywords": [ "faq", "questions", "accordion", "schema" ],
+	"attributes": { "align": { "type": "string", "default": "full" } },
+	"supports": { "align": [ "full" ], "anchor": true, "html": false },
+	"acf": { "mode": "preview", "renderTemplate": "render.php" }
+}

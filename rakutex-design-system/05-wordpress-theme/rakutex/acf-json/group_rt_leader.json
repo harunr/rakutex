@@ -1,0 +1,90 @@
+{
+    "key": "group_rt_leader",
+    "title": "Leader profile",
+    "fields": [
+        {
+            "key": "field_rt_ld_photo",
+            "label": "Portrait (4:5)",
+            "name": "photo",
+            "type": "image",
+            "return_format": "id",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_rt_ld_role",
+            "label": "Role",
+            "name": "role",
+            "type": "text",
+            "placeholder": "Chief Executive Officer"
+        },
+        {
+            "key": "field_rt_ld_name_ja",
+            "label": "Name in Japanese",
+            "name": "name_ja",
+            "type": "text",
+            "instructions": "Optional, e.g. カジ ジャカリア"
+        },
+        {
+            "key": "field_rt_ld_bio",
+            "label": "Biography",
+            "name": "bio",
+            "type": "wysiwyg",
+            "toolbar": "basic",
+            "media_upload": 0
+        },
+        {
+            "key": "field_rt_ld_career",
+            "label": "Career highlights",
+            "name": "career",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add company",
+            "sub_fields": [
+                {
+                    "key": "field_rt_ld_career_company",
+                    "label": "Company",
+                    "name": "company",
+                    "type": "text",
+                    "parent_repeater": "field_rt_ld_career"
+                }
+            ]
+        },
+        {
+            "key": "field_rt_ld_email",
+            "label": "Email",
+            "name": "email",
+            "type": "email"
+        },
+        {
+            "key": "field_rt_ld_phone",
+            "label": "Phone (E.164)",
+            "name": "phone",
+            "type": "text",
+            "placeholder": "+8801776009799"
+        },
+        {
+            "key": "field_rt_ld_whatsapp",
+            "label": "WhatsApp (E.164)",
+            "name": "whatsapp",
+            "type": "text",
+            "placeholder": "+8801676792044"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "rt_leader"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "show_in_rest": 0,
+    "modified": 1767000000
+}

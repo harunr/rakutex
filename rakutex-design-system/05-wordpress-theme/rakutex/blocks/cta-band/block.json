@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rakutex/cta-band",
+	"title": "CTA band",
+	"category": "rakutex",
+	"icon": "megaphone",
+	"description": "Closing call to action: heading with accent, text, quote button and WhatsApp button. Gold or deep olive.",
+	"keywords": [ "cta", "call to action", "quote", "whatsapp" ],
+	"attributes": { "align": { "type": "string", "default": "full" } },
+	"supports": { "align": [ "full" ], "anchor": true, "html": false },
+	"acf": { "mode": "preview", "renderTemplate": "render.php" }
+}

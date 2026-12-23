@@ -1,0 +1,13 @@
+/*
+Theme Name: Raku Tex BD
+Theme URI: https://www.rakutex.com/
+Description: Custom hybrid theme for Raku Tex BD. — theme.json design tokens, ACF Pro blocks, no page builder. Design system v1.0.
+Version: 1.0.0
+Requires at least: 6.6
+Tested up to: 6.7
+Requires PHP: 8.2
+Text Domain: rakutex
+License: Proprietary — built for Raku Tex BD.
+*/
+
+/* Styles live in assets/css (tokens.css + components.css), enqueued from inc/enqueue.php. */
