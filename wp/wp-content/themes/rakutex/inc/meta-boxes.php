@@ -60,6 +60,7 @@ function rakutex_render_category_metabox( WP_Post $post ): void {
 	wp_nonce_field( 'rakutex_save_cpt_meta', 'rakutex_cpt_nonce' );
 	$icon          = (string) rakutex_meta( $post->ID, 'icon', 'knit' );
 	$summary       = (string) rakutex_meta( $post->ID, 'summary', '' );
+	$fabrics       = (string) rakutex_meta( $post->ID, 'typical_fabrics', '' );
 	$product_types = (array) rakutex_meta( $post->ID, 'product_types', array() );
 	$spec_rows     = (array) rakutex_meta( $post->ID, 'spec_rows', array() );
 	$checkpoints   = (array) rakutex_meta( $post->ID, 'checkpoints', array() );
@@ -90,6 +91,10 @@ function rakutex_render_category_metabox( WP_Post $post ): void {
 		<tr>
 			<th><label for="rt_summary"><?php esc_html_e( 'Short Summary (Card)', 'rakutex' ); ?></label></th>
 			<td><textarea id="rt_summary" name="rt_meta[summary]" rows="2" class="large-text"><?php echo esc_textarea( $summary ); ?></textarea></td>
+		</tr>
+		<tr>
+			<th><label for="rt_fabrics"><?php esc_html_e( 'Typical Fabrics (Products page)', 'rakutex' ); ?></label></th>
+			<td><input id="rt_fabrics" type="text" name="rt_meta[typical_fabrics]" value="<?php echo esc_attr( $fabrics ); ?>" class="large-text" placeholder="e.g. single jersey, piqué, rib, interlock, slub"></td>
 		</tr>
 		<tr>
 			<th><?php esc_html_e( 'Product Types (What we make)', 'rakutex' ); ?></th>
@@ -334,6 +339,7 @@ add_action(
 		if ( 'rt_category' === $post_type ) {
 			update_post_meta( $post_id, 'icon', sanitize_key( $raw['icon'] ?? 'knit' ) );
 			update_post_meta( $post_id, 'summary', sanitize_textarea_field( $raw['summary'] ?? '' ) );
+			update_post_meta( $post_id, 'typical_fabrics', sanitize_text_field( $raw['typical_fabrics'] ?? '' ) );
 
 			$types = array();
 			foreach ( (array) ( $raw['product_types'] ?? array() ) as $r ) {

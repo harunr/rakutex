@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RAKUTEX_VERSION', '1.0.4' );
+define( 'RAKUTEX_VERSION', '1.0.5' );
 define( 'RAKUTEX_DIR', get_template_directory() );
 define( 'RAKUTEX_URI', get_template_directory_uri() );
 

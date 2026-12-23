@@ -46,7 +46,7 @@ $items   = array_values( array_filter( (array) rakutex_attr( $attributes, 'items
 	</div>
 </section>
 <?php else : ?>
-<section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--white' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+<section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--paper' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 	<div class="rt-container rt-stack" style="--rt-stack-gap:40px">
 		<div class="rt-stack" style="--rt-stack-gap:12px;max-width:760px">
 			<?php if ( $eyebrow ) : ?><p class="rt-eyebrow"><?php echo esc_html( $eyebrow ); ?></p><?php endif; ?>
@@ -58,26 +58,27 @@ $items   = array_values( array_filter( (array) rakutex_attr( $attributes, 'items
 				<?php foreach ( $items as $i => $item ) :
 					$pts = array_filter( array_map( 'trim', explode( "\n", (string) ( $item['points'] ?? '' ) ) ) );
 					?>
-					<article class="rt-card rt-card--paper" style="padding:28px;gap:12px">
+					<article class="rt-service-card">
 						<div style="display:flex;justify-content:space-between;align-items:center">
-							<span style="color:var(--rt-link)"><?php echo rakutex_icon( (string) ( $item['icon'] ?? 'sourcing' ), 38 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
-							<span style="font-family:var(--rt-font-label);font-weight:600;font-size:20px;color:var(--rt-text-subtle)"><?php echo esc_html( str_pad( (string) ( $i + 1 ), 2, '0', STR_PAD_LEFT ) ); ?></span>
+							<span class="rt-service-card__icon"><?php echo rakutex_icon( (string) ( $item['icon'] ?? 'sourcing' ), 38 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+							<span class="rt-service-card__num"><?php echo esc_html( str_pad( (string) ( $i + 1 ), 2, '0', STR_PAD_LEFT ) ); ?></span>
 						</div>
-						<h3 class="rt-h3" style="font-size:22px"><?php echo esc_html( $item['title'] ); ?></h3>
-						<?php if ( ! empty( $item['text'] ) ) : ?><p class="rt-card__text" style="font-size:15px"><?php echo esc_html( $item['text'] ); ?></p><?php endif; ?>
+						<h3 class="rt-h3 rt-service-card__title" style="font-size:22px"><?php echo esc_html( $item['title'] ); ?></h3>
+						<?php if ( ! empty( $item['text'] ) ) : ?><p class="rt-service-card__text" style="margin:0;font-size:15px;line-height:1.6"><?php echo esc_html( $item['text'] ); ?></p><?php endif; ?>
 						<?php if ( $pts ) : ?>
-							<ul style="margin:6px 0 0;padding:14px 0 0;border-top:1px solid var(--rt-border);list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--rt-text-muted)">
-								<?php foreach ( $pts as $pt ) : ?><li><span style="color:var(--rt-link);font-weight:700;margin-right:8px">✓</span><?php echo esc_html( $pt ); ?></li><?php endforeach; ?>
+							<ul class="rt-service-card__list">
+								<?php foreach ( $pts as $pt ) : ?><li><span class="rt-service-card__check">✓</span><?php echo esc_html( $pt ); ?></li><?php endforeach; ?>
 							</ul>
 						<?php endif; ?>
 					</article>
 				<?php endforeach; ?>
-				<article class="rt-card rt-card--brand" style="padding:28px;gap:14px;justify-content:space-between">
-					<div class="rt-stack" style="--rt-stack-gap:10px">
-						<h3 class="rt-h3" style="font-size:24px;color:#fff"><?php esc_html_e( 'Something else in RMG?', 'rakutex' ); ?></h3>
-						<p class="rt-card__text" style="font-size:15px;color:var(--rt-text-on-brand-muted)"><?php esc_html_e( 'If it’s related to the ready-made garment sector, we will willingly and professionally assist. Tell us what you need.', 'rakutex' ); ?></p>
+				<article class="rt-service-card" style="justify-content:space-between">
+					<div class="rt-stack" style="--rt-stack-gap:12px">
+						<span class="rt-service-card__icon"><?php echo rakutex_icon( 'service', 38 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+						<h3 class="rt-h3 rt-service-card__title" style="font-size:24px"><?php esc_html_e( 'Something else in RMG?', 'rakutex' ); ?></h3>
+						<p class="rt-service-card__text" style="margin:0;font-size:15px;line-height:1.6"><?php esc_html_e( 'If it’s related to the ready-made garment sector, we will willingly and professionally assist. Tell us what you need.', 'rakutex' ); ?></p>
 					</div>
-					<div><a class="rt-btn rt-btn--gold rt-btn--sm" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Ask us →', 'rakutex' ); ?></a></div>
+					<div style="margin-top:12px"><a class="rt-btn rt-btn--gold rt-btn--sm" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Ask us →', 'rakutex' ); ?></a></div>
 				</article>
 			</div>
 		<?php endif; ?>

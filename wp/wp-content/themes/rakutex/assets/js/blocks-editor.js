@@ -432,15 +432,47 @@
 				{ key: 'gravityFormId', label: 'Gravity Forms ID (optional, blank = built-in RFQ form)' }
 			]
 		},
-		'rakutex/cta-band': {
+		'rakutex/why-sustainability': {
 			fields: [
-				{ key: 'style', label: 'Color Style', type: 'select', options: [{ label: 'Gold Band', value: 'gold' }, { label: 'Deep Olive Band', value: 'deep' }] },
+				{ key: 'eyebrow', label: 'Eyebrow' },
 				{ key: 'heading', label: 'Heading' },
 				{ key: 'accent', label: 'Heading Accent' },
-				{ key: 'text', label: 'Supporting Text', type: 'textarea' },
+				{ key: 'body', label: 'Body Paragraphs', type: 'textarea', rows: 5 },
+				{ key: 'stat1Value', label: 'Stat 1 Value' },
+				{ key: 'stat1Label', label: 'Stat 1 Label' },
+				{ key: 'stat2Value', label: 'Stat 2 Value' },
+				{ key: 'stat2Label', label: 'Stat 2 Label' },
+				{ key: 'sourceNote', label: 'Source Note' }
+			]
+		},
+		'rakutex/screening-pillars': {
+			fields: [
+				{ key: 'eyebrow', label: 'Eyebrow' },
+				{ key: 'heading', label: 'Heading' },
+				{ key: 'accent', label: 'Heading Accent' }
+			],
+			repeaters: [
+				{
+					key: 'items',
+					label: 'Screening Pillars',
+					itemLabel: 'Pillar',
+					subfields: [
+						{ key: 'icon', label: 'Icon', type: 'icon', default: 'leaf' },
+						{ key: 'title', label: 'Title' },
+						{ key: 'text', label: 'Description', type: 'textarea' }
+					]
+				}
+			]
+		},
+		'rakutex/cta-band': {
+			fields: [
+				{ key: 'heading', label: 'Heading' },
+				{ key: 'accent', label: 'Heading Accent' },
+				{ key: 'text', label: 'Supporting Text (optional)', type: 'textarea' },
 				{ key: 'primaryLabel', label: 'Primary Button Label' },
 				{ key: 'primaryUrl', label: 'Primary Button URL' },
-				{ key: 'showWhatsapp', label: 'Show WhatsApp Button', type: 'toggle' }
+				{ key: 'showWhatsapp', label: 'Show WhatsApp Button', type: 'toggle' },
+				{ key: 'whatsappLabel', label: 'WhatsApp Button Label' }
 			]
 		}
 	};

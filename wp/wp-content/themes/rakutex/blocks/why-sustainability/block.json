@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/why-sustainability",
+  "title": "Why Sustainability Matters",
+  "description": "Two-column editorial explanation paired with industry CO2 and wastewater stat cards.",
+  "category": "rakutex",
+  "icon": "admin-site",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "Why it matters" },
+    "heading": { "type": "string", "default": "Buyers want to know where" },
+    "accent": { "type": "string", "default": "their clothes come from." },
+    "body": { "type": "string", "default": "Sustainability means keeping the environment at a level the next generation can live with. The apparel industry is a major contributor to emissions and water waste, and some raw materials depend on fertilisers and harmful substances.\n\nWe believe responsible, eco-friendly manufacturing — with organic sourcing, recycling and fair wages — can make RMG a sustainability leader. Meeting these criteria is now how suppliers compete and survive." },
+    "stat1Value": { "type": "string", "default": "~10%" },
+    "stat1Label": { "type": "string", "default": "of global CO₂ emissions are linked to the fashion and textile industry" },
+    "stat2Value": { "type": "string", "default": "~20%" },
+    "stat2Label": { "type": "string", "default": "of global wastewater is attributed to textile production" },
+    "sourceNote": { "type": "string", "default": "Widely cited industry estimates (UNEP, World Bank)." }
+  },
+  "render": "file:./render.php"
+}

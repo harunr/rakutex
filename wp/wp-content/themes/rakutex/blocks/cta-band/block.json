@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "rakutex/cta-band",
   "title": "CTA Band",
-  "description": "Full-width gold or deep olive call-to-action band with primary link and optional WhatsApp button.",
+  "description": "Full-width golden yellow call-to-action band with primary link and optional WhatsApp button.",
   "category": "rakutex",
   "icon": "megaphone",
   "keywords": ["cta", "contact", "whatsapp"],
@@ -18,10 +18,11 @@
     "style": { "type": "string", "default": "gold" },
     "heading": { "type": "string", "default": "Have a tech pack?" },
     "accent": { "type": "string", "default": "Send it today." },
-    "text": { "type": "string", "default": "Share your design, quantities and target price. We’ll match it to the right factory and come back with costing and a sample plan." },
+    "text": { "type": "string", "default": "" },
     "primaryLabel": { "type": "string", "default": "Request a quote →" },
     "primaryUrl": { "type": "string", "default": "/contact/" },
-    "showWhatsapp": { "type": "boolean", "default": true }
+    "showWhatsapp": { "type": "boolean", "default": true },
+    "whatsappLabel": { "type": "string", "default": "WhatsApp us" }
   },
   "render": "file:./render.php"
 }

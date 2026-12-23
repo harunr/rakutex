@@ -30,7 +30,7 @@ foreach ( $certs as $c ) {
 	}
 }
 ?>
-<section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--paper', 'data-rt-cert-dir' => '1' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+<section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--white', 'data-rt-cert-dir' => '1' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 	<div class="rt-container rt-stack" style="--rt-stack-gap:32px">
 		<div class="rt-stack" style="--rt-stack-gap:12px;max-width:760px">
 			<?php if ( $eyebrow ) : ?><p class="rt-eyebrow"><?php echo esc_html( $eyebrow ); ?></p><?php endif; ?>

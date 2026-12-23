@@ -149,7 +149,7 @@ while ( have_posts() ) :
 	<?php endif; ?>
 
 	<?php
-	echo do_blocks( '<!-- wp:rakutex/cta-band {"align":"full"} /-->' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- rendered by the block.
+	echo do_blocks( '<!-- wp:rakutex/cta-band {"align":"full","heading":"Planning a ' . esc_attr( strtolower( get_the_title() ) ) . ' programme?","accent":"Send the tech pack."} /-->' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- rendered by the block.
 endwhile;
 
 get_footer();
