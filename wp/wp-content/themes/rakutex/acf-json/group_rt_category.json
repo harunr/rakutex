@@ -1,0 +1,173 @@
+{
+    "key": "group_rt_category",
+    "title": "Product category",
+    "fields": [
+        {
+            "key": "field_rt_cat_icon",
+            "label": "Icon",
+            "name": "icon",
+            "type": "select",
+            "choices": {
+                "knit": "Knit",
+                "heavyknit": "Heavyknit",
+                "woven": "Woven",
+                "denim": "Denim",
+                "sweater": "Sweater",
+                "outerwear": "Outerwear",
+                "active": "Active",
+                "lingerie": "Lingerie",
+                "accessories": "Accessories",
+                "home": "Home",
+                "sourcing": "Sourcing",
+                "development": "Development",
+                "fabric": "Fabric",
+                "merchandising": "Merchandising",
+                "quality": "Quality",
+                "monitoring": "Monitoring",
+                "logistics": "Logistics",
+                "compliance": "Compliance",
+                "leaf": "Leaf",
+                "globe": "Globe",
+                "factory": "Factory",
+                "kaizen": "Kaizen",
+                "price": "Price",
+                "service": "Service",
+                "users": "Users",
+                "education": "Education",
+                "target": "Target",
+                "flag": "Flag"
+            },
+            "default_value": "knit",
+            "return_format": "value",
+            "ui": 1
+        },
+        {
+            "key": "field_rt_cat_summary",
+            "label": "Card summary",
+            "name": "summary",
+            "type": "textarea",
+            "rows": 2,
+            "instructions": "One line shown on cards, e.g. “T-shirts, polos, tops and bottoms”."
+        },
+        {
+            "key": "field_rt_cat_types",
+            "label": "Product types",
+            "name": "product_types",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add product type",
+            "sub_fields": [
+                {
+                    "key": "field_rt_cat_type_name",
+                    "label": "Name",
+                    "name": "name",
+                    "type": "text",
+                    "parent_repeater": "field_rt_cat_types"
+                },
+                {
+                    "key": "field_rt_cat_type_note",
+                    "label": "Note",
+                    "name": "note",
+                    "type": "text",
+                    "parent_repeater": "field_rt_cat_types"
+                }
+            ]
+        },
+        {
+            "key": "field_rt_cat_fabrics",
+            "label": "Typical fabrics",
+            "name": "typical_fabrics",
+            "type": "text"
+        },
+        {
+            "key": "field_rt_cat_specs",
+            "label": "Capabilities table",
+            "name": "spec_rows",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add row",
+            "sub_fields": [
+                {
+                    "key": "field_rt_cat_spec_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text",
+                    "parent_repeater": "field_rt_cat_specs"
+                },
+                {
+                    "key": "field_rt_cat_spec_value",
+                    "label": "Value",
+                    "name": "value",
+                    "type": "textarea",
+                    "rows": 2,
+                    "parent_repeater": "field_rt_cat_specs"
+                }
+            ]
+        },
+        {
+            "key": "field_rt_cat_gallery",
+            "label": "Gallery",
+            "name": "gallery",
+            "type": "gallery",
+            "max": 4,
+            "return_format": "array",
+            "preview_size": "medium",
+            "instructions": "Up to 4 images. Never show factory names or buyer labels."
+        },
+        {
+            "key": "field_rt_cat_checks",
+            "label": "Quality checkpoints",
+            "name": "checkpoints",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add checkpoint",
+            "sub_fields": [
+                {
+                    "key": "field_rt_cat_check_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text",
+                    "parent_repeater": "field_rt_cat_checks"
+                },
+                {
+                    "key": "field_rt_cat_check_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "text",
+                    "parent_repeater": "field_rt_cat_checks"
+                }
+            ]
+        },
+        {
+            "key": "field_rt_cat_related",
+            "label": "Related categories",
+            "name": "related",
+            "type": "relationship",
+            "post_type": [
+                "rt_category"
+            ],
+            "max": 3,
+            "return_format": "id",
+            "filters": [
+                "search"
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "rt_category"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "show_in_rest": 0,
+    "modified": 1767000000
+}

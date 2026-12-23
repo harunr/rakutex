@@ -1,11 +1,12 @@
-# ==============================================================================
+﻿# ==============================================================================
 # RakuTex BD — 1-Click Automated FTP Deployment Script
 # Fast, secure upload directly to public_html on rakutex.com
 # ==============================================================================
 
 param (
     [switch]$All,
-    [switch]$CssOnly
+    [switch]$CssOnly,
+    [switch]$StagingTheme
 )
 
 $configFile = Join-Path $PSScriptRoot "ftp-credentials.json"
@@ -121,7 +122,26 @@ if ($remoteBase -eq "public_html/") {
     }
 }
 
-if ($CssOnly) {
+if ($StagingTheme) {
+    $themeRoot = Join-Path $PSScriptRoot "wp\wp-content\themes\rakutex"
+    if (-not (Test-Path $themeRoot)) {
+        Write-Host "  [FAIL] Theme folder not found at $themeRoot" -ForegroundColor Red
+        exit 1
+    }
+    Write-Host "Uploading WordPress theme 'rakutex' to staging.rakutex.com..." -ForegroundColor Yellow
+    # Deploy directly to /staging.rakutex.com/wp-content/themes/rakutex/
+    $savedBase = $remoteBase
+    $remoteBase = "staging.rakutex.com/wp-content/themes/rakutex/"
+    $files = Get-ChildItem -Path $themeRoot -Recurse -File | Where-Object {
+        $_.FullName -notmatch "(\.git|\.DS_Store)"
+    }
+    foreach ($f in $files) {
+        $rel = $f.FullName.Substring($themeRoot.Length + 1).Replace('\', '/')
+        Upload-FtpFile -LocalPath $f.FullName -RemotePath $rel
+    }
+    $remoteBase = $savedBase
+}
+elseif ($CssOnly) {
     Write-Host "Uploading latest stylesheet..." -ForegroundColor Yellow
     Upload-FtpFile -LocalPath "$PSScriptRoot\assets\css\style.css" -RemotePath "assets/css/style.css"
 }

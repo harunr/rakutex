@@ -1,0 +1,48 @@
+{
+    "key": "group_rt_block_page_hero",
+    "title": "Block — Page hero",
+    "fields": [
+        {
+            "key": "field_rt_ph_eyebrow",
+            "label": "Eyebrow",
+            "name": "eyebrow",
+            "type": "text"
+        },
+        {
+            "key": "field_rt_ph_heading",
+            "label": "Heading",
+            "name": "heading",
+            "type": "text"
+        },
+        {
+            "key": "field_rt_ph_accent",
+            "label": "Accent (italic gold, appended)",
+            "name": "accent",
+            "type": "text"
+        },
+        {
+            "key": "field_rt_ph_lead",
+            "label": "Lead",
+            "name": "lead",
+            "type": "textarea",
+            "rows": 3
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "rakutex/page-hero"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "show_in_rest": 0,
+    "modified": 1767000000
+}

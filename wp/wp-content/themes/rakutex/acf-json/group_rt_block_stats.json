@@ -1,0 +1,30 @@
+{
+    "key": "group_rt_block_stats",
+    "title": "Block — Stats",
+    "fields": [
+        {
+            "key": "field_rt_st_note",
+            "label": "Source",
+            "name": "",
+            "type": "message",
+            "message": "Stats come from Company settings → Proof. Only verified rows are shown."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "rakutex/stats"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "show_in_rest": 0,
+    "modified": 1767000000
+}

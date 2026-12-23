@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rakutex/stats",
+	"title": "Stats strip",
+	"category": "rakutex",
+	"icon": "chart-bar",
+	"description": "Verified company figures from Raku Tex → Company settings → Proof.",
+	"keywords": [ "numbers", "proof", "stats" ],
+	"attributes": { "align": { "type": "string", "default": "full" } },
+	"supports": { "align": [ "full" ], "anchor": true, "html": false, "multiple": false },
+	"acf": { "mode": "preview", "renderTemplate": "render.php" }
+}

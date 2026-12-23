@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "rakutex/page-hero",
+	"title": "Page hero",
+	"category": "rakutex",
+	"icon": "cover-image",
+	"description": "Olive hero for inner pages: breadcrumb, eyebrow, heading with italic accent, lead.",
+	"keywords": [ "hero", "header", "title" ],
+	"attributes": { "align": { "type": "string", "default": "full" } },
+	"supports": { "align": [ "full" ], "anchor": true, "html": false },
+	"acf": { "mode": "preview", "renderTemplate": "render.php" }
+}

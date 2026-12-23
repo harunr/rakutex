@@ -3,3 +3,11 @@ cpanel-credentials.json
 *.zip
 *.key
 *.pem
+
+# WordPress core & local config (keep wp-content/themes/rakutex tracked)
+wp/*
+!wp/wp-content/
+wp/wp-content/*
+!wp/wp-content/themes/
+wp/wp-content/themes/*
+!wp/wp-content/themes/rakutex/
