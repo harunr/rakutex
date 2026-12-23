@@ -18,7 +18,7 @@
     "style": { "type": "string", "default": "gold" },
     "heading": { "type": "string", "default": "Have a tech pack?" },
     "accent": { "type": "string", "default": "Send it today." },
-    "text": { "type": "string", "default": "Share your style specifications, target FOB and delivery window. We respond within 24 business hours." },
+    "text": { "type": "string", "default": "Share your design, quantities and target price. We’ll match it to the right factory and come back with costing and a sample plan." },
     "primaryLabel": { "type": "string", "default": "Request a quote →" },
     "primaryUrl": { "type": "string", "default": "/contact/" },
     "showWhatsapp": { "type": "boolean", "default": true }

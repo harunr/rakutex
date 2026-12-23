@@ -44,8 +44,9 @@ defined( 'ABSPATH' ) || exit;
 					?>
 					<div>
 						<strong style="color:#fff"><?php echo esc_html( get_the_title( $rakutex_leader ) . ( $rakutex_role ? ', ' . $rakutex_role : '' ) ); ?></strong><br>
-						<?php if ( $rakutex_phone ) : ?><a href="<?php echo esc_url( 'tel:' . $rakutex_phone ); ?>"><?php echo esc_html( $rakutex_phone ); ?></a><?php endif; ?>
-						<?php if ( $rakutex_mail ) : ?> · <a style="color:var(--rt-color-gold-500)" href="<?php echo esc_url( 'mailto:' . $rakutex_mail ); ?>"><?php echo esc_html( $rakutex_mail ); ?></a><?php endif; ?>
+						<?php if ( $rakutex_phone ) : ?><a href="<?php echo esc_url( 'tel:' . preg_replace( '/\s+/', '', $rakutex_phone ) ); ?>"><?php echo esc_html( $rakutex_phone ); ?></a><?php endif; ?>
+						<?php if ( $rakutex_phone && $rakutex_mail ) : ?> · <?php endif; ?>
+						<?php if ( $rakutex_mail ) : ?><a style="color:var(--rt-color-gold-500)" href="<?php echo esc_url( 'mailto:' . $rakutex_mail ); ?>"><?php echo esc_html( $rakutex_mail ); ?></a><?php endif; ?>
 					</div>
 				<?php endforeach; ?>
 			</div>
@@ -53,7 +54,10 @@ defined( 'ABSPATH' ) || exit;
 		<div class="rt-footer__bottom">
 			<span>© <?php echo esc_html( wp_date( 'Y' ) ); ?> Raku Tex BD. <?php esc_html_e( 'All rights reserved. Est. June 2024.', 'rakutex' ); ?></span>
 			<span><?php echo esc_html( (string) rakutex_opt( 'footer_note', 'Partner factory details are shared with buyers on request, under NDA.' ) ); ?></span>
-			<?php the_privacy_policy_link(); ?>
+			<span style="display:inline-flex;gap:18px;flex-wrap:wrap">
+				<a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>" style="text-decoration:underline"><?php esc_html_e( 'Privacy policy', 'rakutex' ); ?></a>
+				<a href="<?php echo esc_url( home_url( '/terms-and-conditions/' ) ); ?>" style="text-decoration:underline"><?php esc_html_e( 'Terms & Conditions', 'rakutex' ); ?></a>
+			</span>
 		</div>
 	</div>
 </footer>
