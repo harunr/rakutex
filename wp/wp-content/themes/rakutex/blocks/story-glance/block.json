@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/story-glance",
+  "title": "Our Story & At a Glance",
+  "description": "Two-column story copy paired with an At a Glance summary table.",
+  "category": "rakutex",
+  "icon": "info-outline",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "eyebrow": { "type": "string", "default": "Our story" },
+    "heading": { "type": "string", "default": "A new company with" },
+    "accent": { "type": "string", "default": "two decades" },
+    "headingSuffix": { "type": "string", "default": "behind it." },
+    "body": { "type": "string", "default": "We are a professional garments buying house specialising in apparel sourcing, product development, quality assurance and export management. Our mission is to bridge the gap between international buyers and reliable manufacturers, with high-quality apparel, competitive pricing and dependable service.\n\nWe work closely with an experienced network of manufacturers so every product meets your specification, quality standard and delivery date. Our commitment to transparency, efficiency and long-term relationships is how we build lasting partnerships.\n\nLeveraging our industry expertise, we deliver everyday essentials that combine quality, compliance and sustainability — built on trust and mutual success." },
+    "tableTitle": { "type": "string", "default": "At a glance" },
+    "rows": {
+      "type": "array",
+      "default": [
+        { "label": "Established", "value": "2 June 2024" },
+        { "label": "Business model", "value": "Sourcing house & buying house" },
+        { "label": "Head office", "value": "Uttara, Dhaka, Bangladesh" },
+        { "label": "Factory network", "value": "100+ partners — knit, woven, sweater, accessories" },
+        { "label": "Markets", "value": "Asia, Europe and the USA — 13 countries served" },
+        { "label": "Buyers", "value": "Brands, retailers, importers, wholesalers — MOQ-based" },
+        { "label": "Commitment", "value": "PQS — Price, Quality & Service" }
+      ]
+    }
+  },
+  "render": "file:./render.php"
+}

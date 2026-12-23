@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "rakutex/mission-vision",
+  "title": "Mission, Vision & Approach",
+  "description": "Three-column Mission (olive), Vision, and Approach cards.",
+  "category": "rakutex",
+  "icon": "lightbulb",
+  "editorScript": "rakutex-blocks-editor",
+  "supports": { "align": ["full"], "anchor": true, "html": false },
+  "attributes": {
+    "align": { "type": "string", "default": "full" },
+    "items": {
+      "type": "array",
+      "default": [
+        { "icon": "target", "title": "Mission", "text": "To bridge the gap between international buyers and reliable garment manufacturers — with high-quality apparel, competitive pricing and dependable service.", "highlight": true },
+        { "icon": "flag", "title": "Vision", "text": "To be Bangladesh’s most comfortable and reliable sourcing company — known for its reputation, supply-chain management and the value it was born with.", "highlight": false },
+        { "icon": "kaizen", "title": "Approach", "text": "Superior quality through continuous innovation, responsible sourcing and process control — with Kaizen, meticulous attention and proactive communication.", "highlight": false }
+      ]
+    }
+  },
+  "render": "file:./render.php"
+}

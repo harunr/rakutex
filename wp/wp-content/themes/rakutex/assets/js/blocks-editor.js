@@ -160,9 +160,48 @@
 		},
 		'rakutex/brand-strip': {
 			fields: [
+				{ key: 'style', label: 'Style', type: 'select', options: [{ label: 'Compact Strip (Home)', value: 'strip' }, { label: 'Deep Olive Band (About)', value: 'deep' }] },
 				{ key: 'eyebrow', label: 'Eyebrow' },
 				{ key: 'heading', label: 'Heading' },
+				{ key: 'accent', label: 'Heading Accent (Italic)' },
+				{ key: 'headingSuffix', label: 'Heading Suffix' },
 				{ key: 'note', label: 'Note', type: 'textarea' }
+			]
+		},
+		'rakutex/story-glance': {
+			fields: [
+				{ key: 'eyebrow', label: 'Eyebrow' },
+				{ key: 'heading', label: 'Heading' },
+				{ key: 'accent', label: 'Heading Accent' },
+				{ key: 'headingSuffix', label: 'Heading Suffix' },
+				{ key: 'body', label: 'Story Paragraphs', type: 'textarea', rows: 6 },
+				{ key: 'tableTitle', label: 'Glance Table Header' }
+			],
+			repeaters: [
+				{
+					key: 'rows',
+					label: 'At a Glance Rows',
+					itemLabel: 'Row',
+					subfields: [
+						{ key: 'label', label: 'Label' },
+						{ key: 'value', label: 'Value' }
+					]
+				}
+			]
+		},
+		'rakutex/mission-vision': {
+			repeaters: [
+				{
+					key: 'items',
+					label: 'Cards',
+					itemLabel: 'Card',
+					subfields: [
+						{ key: 'icon', label: 'Icon', type: 'icon', default: 'target' },
+						{ key: 'title', label: 'Title' },
+						{ key: 'text', label: 'Description', type: 'textarea' },
+						{ key: 'highlight', label: 'Highlight (Olive Card)', type: 'toggle' }
+					]
+				}
 			]
 		},
 		'rakutex/intro-pillars': {
