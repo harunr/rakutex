@@ -16,7 +16,7 @@ $lead    = (string) rakutex_attr( $attributes, 'lead', '' );
 $btn_lbl = (string) rakutex_attr( $attributes, 'buttonLabel', __( 'See how we work', 'rakutex' ) );
 $btn_raw = (string) rakutex_attr( $attributes, 'buttonUrl', '/services/' );
 $btn_url = str_starts_with( $btn_raw, 'http' ) ? $btn_raw : home_url( $btn_raw );
-$items   = array_filter( (array) rakutex_attr( $attributes, 'items', array() ), static fn( $r ) => is_array( $r ) && ! empty( $r['title'] ) );
+$items   = array_values( array_filter( (array) rakutex_attr( $attributes, 'items', array() ), static fn( $r ) => is_array( $r ) && ! empty( $r['title'] ) ) );
 ?>
 <?php if ( 'band' === $style ) : ?>
 <section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--brand' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
@@ -46,29 +46,39 @@ $items   = array_filter( (array) rakutex_attr( $attributes, 'items', array() ), 
 	</div>
 </section>
 <?php else : ?>
-<section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--paper' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
-	<div class="rt-container rt-stack" style="--rt-stack-gap:36px">
+<section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--white' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+	<div class="rt-container rt-stack" style="--rt-stack-gap:40px">
 		<div class="rt-stack" style="--rt-stack-gap:12px;max-width:760px">
 			<?php if ( $eyebrow ) : ?><p class="rt-eyebrow"><?php echo esc_html( $eyebrow ); ?></p><?php endif; ?>
 			<h2 class="rt-h2"><?php echo rakutex_heading( $heading, $accent ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></h2>
 			<?php if ( $lead ) : ?><p class="rt-lead"><?php echo esc_html( $lead ); ?></p><?php endif; ?>
 		</div>
 		<?php if ( $items ) : ?>
-			<div class="rt-grid" style="--rt-grid-min:260px">
-				<?php foreach ( $items as $item ) :
+			<div class="rt-grid" style="--rt-grid-min:min(280px,100%);gap:20px">
+				<?php foreach ( $items as $i => $item ) :
 					$pts = array_filter( array_map( 'trim', explode( "\n", (string) ( $item['points'] ?? '' ) ) ) );
 					?>
-					<article class="rt-card rt-card--white">
-						<div class="rt-card__icon" style="color:var(--rt-link)"><?php echo rakutex_icon( (string) ( $item['icon'] ?? 'sourcing' ), 40 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div>
-						<h3 class="rt-card__title"><?php echo esc_html( $item['title'] ); ?></h3>
-						<?php if ( ! empty( $item['text'] ) ) : ?><p class="rt-card__text"><?php echo esc_html( $item['text'] ); ?></p><?php endif; ?>
+					<article class="rt-card rt-card--paper" style="padding:28px;gap:12px">
+						<div style="display:flex;justify-content:space-between;align-items:center">
+							<span style="color:var(--rt-link)"><?php echo rakutex_icon( (string) ( $item['icon'] ?? 'sourcing' ), 38 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+							<span style="font-family:var(--rt-font-label);font-weight:600;font-size:20px;color:var(--rt-text-subtle)"><?php echo esc_html( str_pad( (string) ( $i + 1 ), 2, '0', STR_PAD_LEFT ) ); ?></span>
+						</div>
+						<h3 class="rt-h3" style="font-size:22px"><?php echo esc_html( $item['title'] ); ?></h3>
+						<?php if ( ! empty( $item['text'] ) ) : ?><p class="rt-card__text" style="font-size:15px"><?php echo esc_html( $item['text'] ); ?></p><?php endif; ?>
 						<?php if ( $pts ) : ?>
-							<ul style="margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.6">
-								<?php foreach ( $pts as $pt ) : ?><li><?php echo esc_html( $pt ); ?></li><?php endforeach; ?>
+							<ul style="margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--rt-text-muted)">
+								<?php foreach ( $pts as $pt ) : ?><li><span style="color:var(--rt-link);font-weight:700;margin-right:6px">✓</span><?php echo esc_html( $pt ); ?></li><?php endforeach; ?>
 							</ul>
 						<?php endif; ?>
 					</article>
 				<?php endforeach; ?>
+				<article class="rt-card rt-card--brand" style="padding:28px;gap:14px;justify-content:space-between">
+					<div class="rt-stack" style="--rt-stack-gap:10px">
+						<h3 class="rt-h3" style="font-size:24px;color:#fff"><?php esc_html_e( 'Something else in RMG?', 'rakutex' ); ?></h3>
+						<p class="rt-card__text" style="font-size:15px;color:var(--rt-text-on-brand-muted)"><?php esc_html_e( 'If it’s related to the ready-made garment sector, we will willingly and professionally assist. Tell us what you need.', 'rakutex' ); ?></p>
+					</div>
+					<div><a class="rt-btn rt-btn--gold rt-btn--sm" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php esc_html_e( 'Ask us →', 'rakutex' ); ?></a></div>
+				</article>
 			</div>
 		<?php endif; ?>
 	</div>

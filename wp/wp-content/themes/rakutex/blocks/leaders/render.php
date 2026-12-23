@@ -47,10 +47,12 @@ $sec_cls = 'full' === $layout ? 'rt-section rt-section--paper' : 'rt-section rt-
 						$photo  = (int) rakutex_meta( $l->ID, 'photo', 0 );
 						$role   = (string) rakutex_meta( $l->ID, 'role', '' );
 						$ja     = (string) rakutex_meta( $l->ID, 'name_ja', '' );
+						$career = (string) rakutex_meta( $l->ID, 'career', '' );
 						$bio    = (string) rakutex_meta( $l->ID, 'bio', '' );
 						$email  = (string) rakutex_meta( $l->ID, 'email', '' );
 						$phone  = (string) rakutex_meta( $l->ID, 'phone', '' );
 						$wa     = (string) rakutex_meta( $l->ID, 'whatsapp', '' );
+						$chips  = array_filter( array_map( 'trim', preg_split( '/[\r\n|]+/', $career ) ) );
 						?>
 						<article style="display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:clamp(28px,4vw,56px);align-items:center;<?php echo $idx > 0 ? 'padding-top:48px;border-top:1px solid var(--rt-border);' : ''; ?>">
 							<div class="rt-arch" style="border-color:var(--rt-border)">
@@ -64,6 +66,16 @@ $sec_cls = 'full' === $layout ? 'rt-section rt-section--paper' : 'rt-section rt-
 								<?php if ( $role ) : ?><p class="rt-eyebrow" style="font-size:12px"><?php echo esc_html( $role ); ?></p><?php endif; ?>
 								<h3 class="rt-h2" style="font-size:clamp(28px,3vw,36px)"><?php echo esc_html( $l->post_title ); ?><?php if ( $ja ) : ?> <span style="font-size:18px;font-weight:400;color:var(--rt-text-subtle)"><?php echo esc_html( $ja ); ?></span><?php endif; ?></h3>
 								<?php if ( $bio ) : ?><div style="color:var(--rt-text-muted);max-width:620px;line-height:1.7"><?php echo wp_kses_post( wpautop( $bio ) ); ?></div><?php endif; ?>
+								<?php if ( $chips ) : ?>
+									<div class="rt-stack" style="--rt-stack-gap:8px">
+										<span style="font-size:13px;color:var(--rt-text-subtle)"><?php esc_html_e( 'Career includes', 'rakutex' ); ?></span>
+										<div style="display:flex;flex-wrap:wrap;gap:8px">
+											<?php foreach ( $chips as $chip ) : ?>
+												<span style="background:var(--rt-surface);border:1px solid var(--rt-border);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--rt-text)"><?php echo esc_html( $chip ); ?></span>
+											<?php endforeach; ?>
+										</div>
+									</div>
+								<?php endif; ?>
 								<?php if ( $email || $wa || $phone ) : ?>
 									<div class="rt-row" style="gap:18px;font-size:14px;margin-top:4px">
 										<?php if ( $email ) : ?><a href="<?php echo esc_url( 'mailto:' . $email ); ?>" style="text-decoration:underline" data-rt-event="email_click"><?php echo esc_html( $email ); ?></a><?php endif; ?>

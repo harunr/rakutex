@@ -2,24 +2,28 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "rakutex/roadmap",
-  "title": "Sustainability & Company Roadmap",
-  "description": "Milestone timeline cards with year, icon, status badge, title and description.",
+  "title": "Vision 2030 Roadmap",
+  "description": "Horizontal 2024–2030 milestone timeline with goal highlight.",
   "category": "rakutex",
   "icon": "flag",
   "editorScript": "rakutex-blocks-editor",
   "supports": { "align": ["full"], "anchor": true, "html": false },
   "attributes": {
     "align": { "type": "string", "default": "full" },
-    "eyebrow": { "type": "string", "default": "Roadmap" },
-    "heading": { "type": "string", "default": "Measurable steps toward" },
-    "accent": { "type": "string", "default": "responsible sourcing." },
-    "lead": { "type": "string", "default": "" },
+    "eyebrow": { "type": "string", "default": "Vision 2030" },
+    "heading": { "type": "string", "default": "Where we’re going —" },
+    "accent": { "type": "string", "default": "and who comes with us." },
+    "lead": { "type": "string", "default": "Goal: $30M business by 2030" },
     "items": {
       "type": "array",
       "default": [
-        { "year": "2024", "title": "100% Accord / RSC-vetted partner base", "text": "Every partner factory audited for structural, electrical, fire and social compliance before onboarding.", "icon": "compliance", "status": "Active" },
-        { "year": "2025", "title": "Preferred fiber & chemical traceability", "text": "Prioritizing GOTS, OCS, GRS and OEKO-TEX Standard 100 mills across core knit and woven programs.", "icon": "leaf", "status": "In progress" },
-        { "year": "2026+", "title": "Digital tech-pack & QA reporting", "text": "Standardized digital AQL inspection logs and buyer-ready compliance packs on every shipment.", "icon": "monitoring", "status": "Active" }
+        { "year": "2024", "title": "Start", "text": "Raku Tex founded with a vision for sustained growth.", "icon": "flag", "status": "done" },
+        { "year": "2025", "title": "Employee education", "text": "Internal training in language, business ethics and personal development.", "icon": "users", "status": "done" },
+        { "year": "2026", "title": "Children’s education", "text": "Financial aid for the education of workers’ children.", "icon": "education", "status": "active" },
+        { "year": "2027", "title": "Training institute", "text": "Developing mid-level managers for the RMG sector.", "icon": "education", "status": "upcoming" },
+        { "year": "2028", "title": "Japan office", "text": "Closer to our customers, for better service.", "icon": "globe", "status": "upcoming" },
+        { "year": "2029", "title": "Green factory", "text": "Our own factory, built on sustainable approaches.", "icon": "leaf", "status": "upcoming" },
+        { "year": "2030", "title": "$30M business", "text": "The milestone our growth plan is built towards.", "icon": "target", "status": "upcoming" }
       ]
     }
   },
