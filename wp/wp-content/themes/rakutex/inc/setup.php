@@ -16,7 +16,7 @@ add_action(
 		add_theme_support( 'responsive-embeds' );
 		add_theme_support( 'html5', array( 'search-form', 'gallery', 'caption', 'style', 'script', 'navigation-widgets' ) );
 		add_theme_support( 'editor-styles' );
-		add_editor_style( array( 'assets/css/tokens.css', 'assets/css/components.css' ) );
+		add_editor_style( array( 'assets/css/fonts.css', 'assets/css/tokens.css', 'assets/css/components.css' ) );
 		remove_theme_support( 'core-block-patterns' );
 
 		register_nav_menus(

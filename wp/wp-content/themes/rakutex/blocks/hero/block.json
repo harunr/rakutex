@@ -10,17 +10,17 @@
   "supports": { "align": ["full"], "anchor": true, "html": false },
   "attributes": {
     "align": { "type": "string", "default": "full" },
-    "eyebrow": { "type": "string", "default": "Bangladesh Apparel Sourcing & Buying House · Est. 2024" },
-    "heading": { "type": "string", "default": "A sourcing platform of" },
-    "accent": { "type": "string", "default": "quality and comfort." },
-    "lead": { "type": "string", "default": "Direct factory sourcing, technical development, inline AQL quality inspection, and compliant export logistics from Dhaka to global apparel brands." },
+    "eyebrow": { "type": "string", "default": "Sourcing & buying house · Dhaka, Bangladesh" },
+    "heading": { "type": "string", "default": "Apparel sourcing built on" },
+    "accent": { "type": "string", "default": "price, quality & service." },
+    "lead": { "type": "string", "default": "Raku Tex BD. connects brands, retailers and importers with a vetted network of 100+ Bangladeshi factories — knit, woven, sweater and beyond — and monitors every order from cotton to final finishing." },
     "primaryLabel": { "type": "string", "default": "Request a quote →" },
     "primaryUrl": { "type": "string", "default": "/contact/" },
     "secondaryLabel": { "type": "string", "default": "Explore products" },
     "secondaryUrl": { "type": "string", "default": "/products/" },
     "imageId": { "type": "integer", "default": 0 },
-    "badgeTitle": { "type": "string", "default": "PQS Standard" },
-    "badgeText": { "type": "string", "default": "Price · Quality · Service" }
+    "badgeTitle": { "type": "string", "default": "100% inspection programmes" },
+    "badgeText": { "type": "string", "default": "run for leading Japanese buyers over the past seven years" }
   },
   "render": "file:./render.php"
 }

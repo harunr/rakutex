@@ -12,13 +12,13 @@
   "attributes": {
     "align": { "type": "string", "default": "full" },
     "eyebrow": { "type": "string", "default": "What we source" },
-    "heading": { "type": "string", "default": "Ten apparel" },
-    "accent": { "type": "string", "default": "categories." },
-    "lead": { "type": "string", "default": "From everyday circular knits to technical outerwear and denim — sourced through audited specialist factories." },
-    "showFilters": { "type": "boolean", "default": true },
+    "heading": { "type": "string", "default": "Every category Bangladesh makes well —" },
+    "accent": { "type": "string", "default": "360° coverage." },
+    "lead": { "type": "string", "default": "" },
+    "showFilters": { "type": "boolean", "default": false },
     "showSearch": { "type": "boolean", "default": false },
     "compact": { "type": "boolean", "default": false },
-    "linkLabel": { "type": "string", "default": "View all categories" },
+    "linkLabel": { "type": "string", "default": "View all products" },
     "linkUrl": { "type": "string", "default": "/products/" }
   },
   "render": "file:./render.php"

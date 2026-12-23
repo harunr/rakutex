@@ -10,7 +10,8 @@ defined( 'ABSPATH' ) || exit;
 add_action(
 	'wp_enqueue_scripts',
 	function () {
-		wp_enqueue_style( 'rakutex-tokens', RAKUTEX_URI . '/assets/css/tokens.css', array(), RAKUTEX_VERSION );
+		wp_enqueue_style( 'rakutex-fonts', RAKUTEX_URI . '/assets/css/fonts.css', array(), RAKUTEX_VERSION );
+		wp_enqueue_style( 'rakutex-tokens', RAKUTEX_URI . '/assets/css/tokens.css', array( 'rakutex-fonts' ), RAKUTEX_VERSION );
 		wp_enqueue_style( 'rakutex-components', RAKUTEX_URI . '/assets/css/components.css', array( 'rakutex-tokens' ), RAKUTEX_VERSION );
 		wp_enqueue_script(
 			'rakutex-site',

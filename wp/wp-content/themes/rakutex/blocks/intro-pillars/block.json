@@ -3,25 +3,26 @@
   "apiVersion": 3,
   "name": "rakutex/intro-pillars",
   "title": "Intro & PQS Pillars",
-  "description": "Introduction copy paired with the 3 PQS (Price, Quality, Service) or custom pillar cards.",
+  "description": "Introduction copy paired with the 4 PQS + Kaizen pillar cards.",
   "category": "rakutex",
   "icon": "columns",
   "editorScript": "rakutex-blocks-editor",
   "supports": { "align": ["full"], "anchor": true, "html": false },
   "attributes": {
     "align": { "type": "string", "default": "full" },
-    "eyebrow": { "type": "string", "default": "Why Raku Tex BD." },
-    "heading": { "type": "string", "default": "Built on the" },
-    "accent": { "type": "string", "default": "PQS principle." },
-    "text": { "type": "string", "default": "We pair Japanese-trained quality discipline with deep Dhaka manufacturing relationships so buyers get predictable landed cost, zero-surprise QC, and responsive merchandising." },
-    "linkLabel": { "type": "string", "default": "About our company" },
+    "eyebrow": { "type": "string", "default": "Who we are" },
+    "heading": { "type": "string", "default": "Your sourcing team, inside" },
+    "accent": { "type": "string", "default": "Bangladesh." },
+    "text": { "type": "string", "default": "We bridge the gap between international buyers and reliable garment manufacturers. From product development and raw-material sourcing to production follow-up, quality control, shipment and export documentation, one accountable team handles every stage.\n\nFor the Japanese market — where quality is everything — we have run 100% inspection programmes for leading customers for seven years. That discipline now serves buyers across Asia, Europe and the USA." },
+    "linkLabel": { "type": "string", "default": "More about Raku Tex →" },
     "linkUrl": { "type": "string", "default": "/about/" },
     "items": {
       "type": "array",
       "default": [
-        { "icon": "price", "title": "Price", "text": "Transparent costing across yarn, fabric, trim and CM so your target FOB is met without cutting corners." },
-        { "icon": "quality", "title": "Quality", "text": "Multi-stage inline and AQL 2.5 final inspections backed by experienced QA merchandisers." },
-        { "icon": "service", "title": "Service", "text": "Single-point accountability from tech pack & lab dips to vessel booking and export documentation." }
+        { "icon": "price", "title": "Price", "text": "Competitive costing from the right factory for your product, quantity and MOQ." },
+        { "icon": "quality", "title": "Quality", "text": "Monitored from cotton to final finishing, with inspection at every stage." },
+        { "icon": "service", "title": "Service", "text": "Proactive updates and one point of contact from inquiry to shipment." },
+        { "icon": "kaizen", "title": "Kaizen", "text": "A culture of continuous improvement, learned working for Japanese customers." }
       ]
     }
   },

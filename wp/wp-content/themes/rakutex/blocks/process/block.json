@@ -11,18 +11,18 @@
   "supports": { "align": ["full"], "anchor": true, "html": false },
   "attributes": {
     "align": { "type": "string", "default": "full" },
-    "eyebrow": { "type": "string", "default": "How we work" },
-    "heading": { "type": "string", "default": "From tech pack to" },
-    "accent": { "type": "string", "default": "port departure." },
+    "eyebrow": { "type": "string", "default": "Work model" },
+    "heading": { "type": "string", "default": "One brief in. Four controlled phases." },
+    "accent": { "type": "string", "default": "One shipment out." },
     "lead": { "type": "string", "default": "" },
     "style": { "type": "string", "default": "grid" },
     "items": {
       "type": "array",
       "default": [
-        { "phase": "01", "title": "Tech Pack & Costing", "text": "Review BOM, target FOB, fabric availability and match to vetted partner factories.", "steps": "BOM & spec audit\nTransparent FOB quote" },
-        { "phase": "02", "title": "Sampling & Approvals", "text": "Proto, fit, lab dips, strike-offs and pre-production (PP) sample sign-off.", "steps": "7–14 day proto sample\nPP sample lock" },
-        { "phase": "03", "title": "Bulk Production & QC", "text": "Daily inline floor monitoring, fabric shrinkage checks and AQL 2.5 final audit.", "steps": "Inline QA checks\nAQL 2.5 final report" },
-        { "phase": "04", "title": "Export & Delivery", "text": "Full shipping docs, inspection certificates and container loading supervision.", "steps": "GSP / CO / packing list\nOn-time vessel departure" }
+        { "phase": "01", "icon": "sourcing", "title": "Quotation & product development", "text": "Inquiry received, your needs evaluated, the right supplier selected and costed.", "steps": "" },
+        { "phase": "02", "icon": "target", "title": "Risk analysis", "text": "We get to know you, run a product SWOT and analyse every requirement.", "steps": "" },
+        { "phase": "03", "icon": "quality", "title": "Quality management", "text": "Supplier aligned and briefed, TNA set, quality guidelines fixed, certificates verified.", "steps": "" },
+        { "phase": "04", "icon": "logistics", "title": "Product execution", "text": "Testing, inspection, shipment preparation and final documentation.", "steps": "" }
       ]
     }
   },

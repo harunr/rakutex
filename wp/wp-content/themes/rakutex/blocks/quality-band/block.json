@@ -10,11 +10,11 @@
   "supports": { "align": ["full"], "anchor": true, "html": false },
   "attributes": {
     "align": { "type": "string", "default": "full" },
-    "eyebrow": { "type": "string", "default": "Compliance & QA" },
-    "heading": { "type": "string", "default": "Audited factories," },
-    "accent": { "type": "string", "default": "verified standards." },
-    "text": { "type": "string", "default": "Every partner factory is vetted across social, environmental, chemical safety, and quality management standards before order placement." },
-    "buttonLabel": { "type": "string", "default": "See all standards →" },
+    "eyebrow": { "type": "string", "default": "Quality & compliance" },
+    "heading": { "type": "string", "default": "From cotton to final finishing," },
+    "accent": { "type": "string", "default": "we watch every corner." },
+    "text": { "type": "string", "default": "We only work with factories we have screened and continue to monitor. Their certifications are verified for validity before an order starts — and shared with you on request." },
+    "buttonLabel": { "type": "string", "default": "Sustainability & compliance" },
     "buttonUrl": { "type": "string", "default": "/sustainability/" }
   },
   "render": "file:./render.php"

@@ -3,25 +3,30 @@
   "apiVersion": 3,
   "name": "rakutex/services-list",
   "title": "Services List",
-  "description": "End-to-end apparel sourcing services in light cards or olive band layout.",
+  "description": "End-to-end apparel sourcing services in olive band or light cards layout.",
   "category": "rakutex",
   "icon": "portfolio",
   "editorScript": "rakutex-blocks-editor",
   "supports": { "align": ["full"], "anchor": true, "html": false },
   "attributes": {
     "align": { "type": "string", "default": "full" },
-    "eyebrow": { "type": "string", "default": "End-to-end execution" },
-    "heading": { "type": "string", "default": "Sourcing services built for" },
-    "accent": { "type": "string", "default": "global buyers." },
-    "lead": { "type": "string", "default": "" },
-    "style": { "type": "string", "default": "cards" },
+    "eyebrow": { "type": "string", "default": "Services" },
+    "heading": { "type": "string", "default": "One partner from first sample to" },
+    "accent": { "type": "string", "default": "final shipment." },
+    "lead": { "type": "string", "default": "Use us end to end, or for the stages you need. If it’s related to the RMG sector, we will assist professionally." },
+    "style": { "type": "string", "default": "band" },
+    "buttonLabel": { "type": "string", "default": "See how we work" },
+    "buttonUrl": { "type": "string", "default": "/services/" },
     "items": {
       "type": "array",
       "default": [
-        { "icon": "sourcing", "title": "Factory Sourcing & Costing", "text": "Matching each style to audited partner mills and garment factories with transparent FOB breakdowns.", "points": "Factory vetting & capacity allocation\nTarget FOB & MOQ negotiation" },
-        { "icon": "development", "title": "Sample & Fabric Development", "text": "Proto, fit, PP and TOP sample management alongside lab dips, strike-offs and wash trials.", "points": "7–14 day proto turnarounds\nFabric & trim R&D" },
-        { "icon": "quality", "title": "Inline & Final QA (AQL 2.5)", "text": "Independent on-site QA inspectors monitoring cutting, sewing, finishing and AQL 2.5 final audit.", "points": "Daily inline checkpoints\nPhoto-documented inspection reports" },
-        { "icon": "logistics", "title": "Compliance & Export Logistics", "text": "Full export documentation, customs coordination and on-time FOB / CIF shipment tracking.", "points": "L/C & TT documentation\nFreight & consolidation coordination" }
+        { "icon": "sourcing", "title": "Apparel & factory sourcing", "text": "Any garment Bangladesh can make, matched to the right factory.", "points": "" },
+        { "icon": "development", "title": "Product & sample development", "text": "Turning your tech pack into approved samples.", "points": "" },
+        { "icon": "fabric", "title": "Fabric & material sourcing", "text": "Fabrics, trims and accessories to your specification.", "points": "" },
+        { "icon": "merchandising", "title": "Merchandising & order coordination", "text": "Time-and-action plans and one point of contact.", "points": "" },
+        { "icon": "quality", "title": "Quality assurance & control", "text": "Inspections from yarn to packed carton.", "points": "" },
+        { "icon": "monitoring", "title": "Production monitoring & compliance", "text": "Daily follow-up and verified factory certifications.", "points": "" },
+        { "icon": "logistics", "title": "Shipment & logistics coordination", "text": "Shipment preparation and export documentation.", "points": "" }
       ]
     }
   },
