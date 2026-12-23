@@ -352,6 +352,24 @@
 				}
 			]
 		},
+		'rakutex/buyer-types': {
+			fields: [
+				{ key: 'eyebrow', label: 'Eyebrow' },
+				{ key: 'heading', label: 'Heading' },
+				{ key: 'accent', label: 'Heading Accent (Italic Gold)' }
+			],
+			repeaters: [
+				{
+					key: 'items',
+					label: 'Buyer Types',
+					itemLabel: 'Buyer Type',
+					subfields: [
+						{ key: 'title', label: 'Title' },
+						{ key: 'text', label: 'Subtitle' }
+					]
+				}
+			]
+		},
 		'rakutex/faq': {
 			fields: [
 				{ key: 'eyebrow', label: 'Eyebrow' },

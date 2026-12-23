@@ -21,8 +21,10 @@
     "items": {
       "type": "array",
       "default": [
-        { "question": "What are your typical MOQs?", "answer": "MOQs depend on fabric and construction. Knitwear typically starts around 500–1,000 pieces per style/colour, with flexible trial runs for new partner brands." },
-        { "question": "What is the standard production lead time?", "answer": "Sample development takes 7–14 days. Bulk production runs 45–75 days from fabric and trim approval depending on wash and embellishment." }
+        { "question": "Do you own a factory?", "answer": "No. Raku Tex BD. is a sourcing and buying house working with 100+ partner factories across knit, woven, sweater and accessories. Our own green factory is part of our Vision 2030 roadmap." },
+        { "question": "What is your minimum order quantity (MOQ)?", "answer": "MOQs depend on fabric and construction. Knitwear typically starts around 500–1,000 pieces per style/colour, with flexible trial runs for new partner brands." },
+        { "question": "Can you tell us which factories you work with?", "answer": "Partner factory details and valid compliance certificates are shared with buyers on request, under mutual NDA." },
+        { "question": "Which certifications do your factories hold?", "answer": "Our partner network holds 21+ audited standards across materials, social, environmental, safety and quality — including GOTS, OCS, GRS, OEKO-TEX, BSCI, SEDEX/SMETA, WRAP, Accord, RSC, HIGG FEM, ISO 9001 and C-TPAT." }
       ]
     }
   },

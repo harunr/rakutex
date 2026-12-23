@@ -16,7 +16,7 @@ $body    = (string) rakutex_attr( $attributes, 'body', '' );
 $t_title = (string) rakutex_attr( $attributes, 'tableTitle', __( 'At a glance', 'rakutex' ) );
 $rows    = array_filter( (array) rakutex_attr( $attributes, 'rows', array() ), static fn( $r ) => is_array( $r ) && ! empty( $r['label'] ) );
 ?>
-<section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--white' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+<section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--paper' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 	<div class="rt-container rt-split" style="align-items:start">
 		<div class="rt-stack" style="--rt-stack-gap:20px">
 			<?php if ( $eyebrow ) : ?><p class="rt-eyebrow"><?php echo esc_html( $eyebrow ); ?></p><?php endif; ?>

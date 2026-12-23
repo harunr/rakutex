@@ -54,7 +54,7 @@ $items   = array_values( array_filter( (array) rakutex_attr( $attributes, 'items
 			<?php if ( $lead ) : ?><p class="rt-lead"><?php echo esc_html( $lead ); ?></p><?php endif; ?>
 		</div>
 		<?php if ( $items ) : ?>
-			<div class="rt-grid" style="--rt-grid-min:min(280px,100%);gap:20px">
+			<div class="rt-grid" style="--rt-grid-min:min(320px,100%);gap:20px">
 				<?php foreach ( $items as $i => $item ) :
 					$pts = array_filter( array_map( 'trim', explode( "\n", (string) ( $item['points'] ?? '' ) ) ) );
 					?>
@@ -66,8 +66,8 @@ $items   = array_values( array_filter( (array) rakutex_attr( $attributes, 'items
 						<h3 class="rt-h3" style="font-size:22px"><?php echo esc_html( $item['title'] ); ?></h3>
 						<?php if ( ! empty( $item['text'] ) ) : ?><p class="rt-card__text" style="font-size:15px"><?php echo esc_html( $item['text'] ); ?></p><?php endif; ?>
 						<?php if ( $pts ) : ?>
-							<ul style="margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--rt-text-muted)">
-								<?php foreach ( $pts as $pt ) : ?><li><span style="color:var(--rt-link);font-weight:700;margin-right:6px">✓</span><?php echo esc_html( $pt ); ?></li><?php endforeach; ?>
+							<ul style="margin:6px 0 0;padding:14px 0 0;border-top:1px solid var(--rt-border);list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--rt-text-muted)">
+								<?php foreach ( $pts as $pt ) : ?><li><span style="color:var(--rt-link);font-weight:700;margin-right:8px">✓</span><?php echo esc_html( $pt ); ?></li><?php endforeach; ?>
 							</ul>
 						<?php endif; ?>
 					</article>

@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "rakutex/process",
   "title": "Work Model / Process",
-  "description": "Step-by-step apparel sourcing workflow in grid, tabs, or vertical layout.",
+  "description": "Step-by-step apparel sourcing workflow in grid, interactive tabs, or vertical layout.",
   "category": "rakutex",
   "icon": "list-view",
   "editorScript": "rakutex-blocks-editor",
@@ -19,10 +19,34 @@
     "items": {
       "type": "array",
       "default": [
-        { "phase": "01", "icon": "sourcing", "title": "Quotation & product development", "text": "Inquiry received, your needs evaluated, the right supplier selected and costed.", "steps": "" },
-        { "phase": "02", "icon": "target", "title": "Risk analysis", "text": "We get to know you, run a product SWOT and analyse every requirement.", "steps": "" },
-        { "phase": "03", "icon": "quality", "title": "Quality management", "text": "Supplier aligned and briefed, TNA set, quality guidelines fixed, certificates verified.", "steps": "" },
-        { "phase": "04", "icon": "logistics", "title": "Product execution", "text": "Testing, inspection, shipment preparation and final documentation.", "steps": "" }
+        {
+          "phase": "01",
+          "icon": "sourcing",
+          "title": "Quotation & product development",
+          "text": "Your inquiry is evaluated against what Bangladesh does best. We select the right supplier from our network, cost the product and plan development.",
+          "steps": "Inquiry received\nEvaluation of your needs\nSupplier selection\nCosting and quotation"
+        },
+        {
+          "phase": "02",
+          "icon": "target",
+          "title": "Risk analysis",
+          "text": "We get to know your brand requirements, run a product SWOT and analyse fabric, wash and compliance risks before bulk booking.",
+          "steps": "Brand & market alignment\nProduct SWOT analysis\nFabric & trim risk check\nCompliance pre-screening"
+        },
+        {
+          "phase": "03",
+          "icon": "quality",
+          "title": "Quality management",
+          "text": "Supplier aligned and briefed, time-and-action (TNA) calendar locked, quality guidelines fixed and factory certificates verified.",
+          "steps": "Supplier briefing & TNA lock\nLab-dip & PP sample sign-off\nQuality standards fixed\nCertificate validity check"
+        },
+        {
+          "phase": "04",
+          "icon": "logistics",
+          "title": "Product execution",
+          "text": "Daily inline monitoring, lab testing, AQL 2.5 final inspection, shipment preparation and final export documentation.",
+          "steps": "Inline production monitoring\nLab testing & pre-final QA\nAQL 2.5 final inspection\nExport docs & vessel booking"
+        }
       ]
     }
   },
