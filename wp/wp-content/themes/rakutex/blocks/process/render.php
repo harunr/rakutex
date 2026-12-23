@@ -54,7 +54,7 @@ $items   = array_values( array_filter( (array) rakutex_attr( $attributes, 'items
 					</div>
 				<?php endforeach; ?>
 			</div>
-			<div><a class="rt-link-arrow" href="<?php echo esc_url( home_url( '/services/' ) ); ?>"><?php esc_html_e( 'See every step of the work model →', 'rakutex' ); ?></a></div>
+			<div><a class="rt-link-arrow" href="<?php echo esc_url( home_url( '/services/' ) ); ?>"><?php esc_html_e( 'See every step of the work model', 'rakutex' ); ?></a></div>
 		<?php endif; ?>
 	</div>
 </section>

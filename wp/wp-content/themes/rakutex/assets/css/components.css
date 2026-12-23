@@ -203,3 +203,19 @@ a:hover { color: var(--rt-link-hover); }
 @media (max-width: 600px) { .rt-fab { right: 16px; bottom: 16px; width: 54px; height: 54px; } }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+/* WordPress block wrapper & heading-color parity */
+.rt-content > section,
+.rt-content > [class*="wp-block-rakutex"] {
+  margin-block: 0;
+  max-width: none;
+  width: 100%;
+}
+.rt-section--brand h1,
+.rt-section--brand h2,
+.rt-section--brand h3,
+.rt-section--deep h1,
+.rt-section--deep h2,
+.rt-section--deep h3 {
+  color: var(--rt-text-on-brand);
+}

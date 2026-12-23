@@ -14,7 +14,7 @@
     "heading": { "type": "string", "default": "Your sourcing team, inside" },
     "accent": { "type": "string", "default": "Bangladesh." },
     "text": { "type": "string", "default": "We bridge the gap between international buyers and reliable garment manufacturers. From product development and raw-material sourcing to production follow-up, quality control, shipment and export documentation, one accountable team handles every stage.\n\nFor the Japanese market — where quality is everything — we have run 100% inspection programmes for leading customers for seven years. That discipline now serves buyers across Asia, Europe and the USA." },
-    "linkLabel": { "type": "string", "default": "More about Raku Tex →" },
+    "linkLabel": { "type": "string", "default": "More about Raku Tex" },
     "linkUrl": { "type": "string", "default": "/about/" },
     "items": {
       "type": "array",

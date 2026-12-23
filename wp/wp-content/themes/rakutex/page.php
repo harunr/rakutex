@@ -9,7 +9,7 @@
 defined( 'ABSPATH' ) || exit;
 get_header();
 
-echo '<div class="rt-content is-layout-constrained has-global-padding">';
+echo '<div class="rt-content">';
 while ( have_posts() ) :
 	the_post();
 	the_content();
