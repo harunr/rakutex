@@ -29,7 +29,7 @@ $rakutex_schema = array(
 );
 ?>
 <section <?php echo get_block_wrapper_attributes( array( 'class' => 'rt-section rt-section--paper' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
-	<div class="rt-container rt-split">
+	<div class="rt-container rt-faq-split">
 		<div class="rt-stack" style="--rt-stack-gap:16px">
 			<?php if ( $rakutex_eyebrow ) : ?><p class="rt-eyebrow"><?php echo esc_html( $rakutex_eyebrow ); ?></p><?php endif; ?>
 			<h2 class="rt-h2"><?php echo esc_html( $rakutex_heading ); ?></h2>
