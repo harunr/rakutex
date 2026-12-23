@@ -11,9 +11,11 @@
   "attributes": {
     "align": { "type": "string", "default": "full" },
     "eyebrow": { "type": "string", "default": "Leadership" },
-    "heading": { "type": "string", "default": "Direct accountability from" },
-    "accent": { "type": "string", "default": "our founders." },
+    "heading": { "type": "string", "default": "Four decades of RMG experience," },
+    "accent": { "type": "string", "default": "between two people." },
     "lead": { "type": "string", "default": "" },
+    "linkLabel": { "type": "string", "default": "Meet the team" },
+    "linkUrl": { "type": "string", "default": "/about/" },
     "layout": { "type": "string", "default": "teaser" }
   },
   "render": "file:./render.php"
