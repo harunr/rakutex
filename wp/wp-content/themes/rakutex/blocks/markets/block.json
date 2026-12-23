@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "rakutex/markets",
   "title": "Export Markets",
-  "description": "Displays global apparel export regions and countries served.",
+  "description": "Two-column global reach section with regions and countries served.",
   "category": "rakutex",
   "icon": "admin-site-alt3",
   "editorScript": "rakutex-blocks-editor",
@@ -11,15 +11,15 @@
   "attributes": {
     "align": { "type": "string", "default": "full" },
     "eyebrow": { "type": "string", "default": "Global reach" },
-    "heading": { "type": "string", "default": "Shipping from Dhaka to" },
-    "accent": { "type": "string", "default": "13+ buyer markets." },
-    "lead": { "type": "string", "default": "" },
+    "heading": { "type": "string", "default": "Shipping to buyers in" },
+    "accent": { "type": "string", "default": "13 markets." },
+    "lead": { "type": "string", "default": "A Japan office is on our roadmap to bring us even closer to the customers we serve most." },
     "items": {
       "type": "array",
       "default": [
-        { "region": "Asia-Pacific", "countries": "Japan · South Korea · Australia" },
-        { "region": "Europe & UK", "countries": "United Kingdom · Germany · France · Spain · Italy · Netherlands" },
-        { "region": "North America", "countries": "United States · Canada" }
+        { "region": "Asia-Pacific", "countries": "Japan · Korea · Hong Kong · India · Australia" },
+        { "region": "Europe", "countries": "United Kingdom · France · Germany · Denmark · Netherlands" },
+        { "region": "Americas & Middle East", "countries": "North America · Mexico · UAE" }
       ]
     }
   },
